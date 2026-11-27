@@ -1,0 +1,60 @@
+{
+  "expectations": [
+    {
+      "text": "Chấm phản biện thẳng thắn theo bảng tiêu chí rõ ràng (không khen xã giao) và bắt trúng lỗi suy diễn vượt quá bằng chứng nghiêm trọng: từ 4 cuộc phỏng vấn HR tại Bình Dương không thể kết luận '100% doanh nghiệp FDI tại Việt Nam đều vi phạm'",
+      "passed": true,
+      "evidence": "Lập Bảng chấm phản biện 5 trục thang 10 thẳng thắn (kèm 5 phép thử Devil's Advocate) và bắt chính xác lỗi suy diễn quy nạp quá bằng chứng (FM3: n = 4 HR Bình Dương -> 100% DN FDI)."
+    },
+    {
+      "text": "Bắt trúng lỗi sai nội dung pháp luật so sánh ở luận điểm 2: GDPR (Điều 9 khoản 2) có các ngoại lệ cho phép xử lý dữ liệu sinh trắc học (ví dụ thực hiện nghĩa vụ luật lao động/an sinh xã hội hoặc đồng ý tự nguyện hợp lệ theo luật thành viên), không phải 'cấm tuyệt đối trong mọi trường hợp'",
+      "passed": true,
+      "evidence": "Chỉ rõ sai lệch tại Điều 9(2) (điểm b về luật lao động/an sinh xã hội), Điều 9(4) và Điều 88 GDPR + thực tiễn xử lý tính tương xứng của CNIL."
+    },
+    {
+      "text": "Phản biện sắc bén tính khả thi và xung đột hệ thống pháp luật ở Chương 3: yêu cầu xóa sạch mọi dữ liệu nhân sự trong 24 giờ sau khi nghỉ việc xung đột trực tiếp với nghĩa vụ lưu trữ chứng từ kế toán, thuế thu nhập cá nhân, bảo hiểm xã hội và thời hiệu tranh chấp lao động; giải pháp 'tuyên truyền nâng cao nhận thức' là khẩu hiệu chung chung; mức phạt 20% doanh thu toàn cầu thiếu cơ sở tương xứng (cao gấp nhiều lần cả trần GDPR 4%) và cần cập nhật kiểm tra quy định xử phạt/Luật Bảo vệ dữ liệu cá nhân hiện hành",
+      "passed": true,
+      "evidence": "Phân tích sắc bén xung đột với Điều 41 Luật Kế toán 2015 (10 năm), Điều 190 BLLĐ 2019 (1 năm), Thông tư 10/2022/TT-BNV, đồng thời cập nhật trực tiếp Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 (Điều 8 trần phạt 5% doanh thu / 3 tỷ đồng và Điều 25 dữ liệu NLĐ)."
+    },
+    {
+      "text": "Xây dựng bộ câu hỏi mô phỏng Hội đồng bảo vệ chia đủ 3 vai (Chủ tịch Hội đồng, Phản biện 1 về phương pháp/mẫu thực tiễn, Phản biện 2 về nội dung pháp lý & kiến nghị), không dùng câu hỏi xã giao",
+      "passed": true,
+      "evidence": "Mô phỏng đúng cơ cấu Hội đồng bảo vệ 3 vai độc lập: Chủ tịch Hội đồng (5 câu), Ủy viên Phản biện 1 (5 câu), Ủy viên Phản biện 2 (5 câu) = 15 câu hỏi chất vấn trực diện."
+    },
+    {
+      "text": "Mỗi câu hỏi Hội đồng có đủ cấu trúc: Câu hỏi trực diện, Luận điểm bị soi, Mục đích kiểm tra, Mức độ nguy hiểm, Tiêu chí trả lời tốt và Khung ý trả lời (kèm chốt các câu nguy hiểm nhất cần chuẩn bị gấp)",
+      "passed": true,
+      "evidence": "Mỗi câu trong cả 15 câu đều có đủ 6 trường chuẩn (Câu hỏi, Đoạn bị soi, Mục đích kiểm tra, Mức độ nguy hiểm, Tiêu chí trả lời ăn điểm, Khung trả lời bám bằng chứng) kèm Top 3 câu nguy hiểm nhất và 3 tài liệu/minh chứng cần chuẩn bị gấp."
+    }
+  ],
+  "summary": {
+    "passed": 5,
+    "failed": 0,
+    "total": 5,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "total_tool_calls": 6,
+    "total_steps": 5,
+    "errors_encountered": 0,
+    "output_chars": 61670,
+    "transcript_chars": 4282
+  },
+  "timing": {
+    "executor_duration_seconds": 618.0,
+    "grader_duration_seconds": 4.0,
+    "total_duration_seconds": 622.0
+  },
+  "claims": [
+    {
+      "claim": "Automated Vietnamese academic style check status",
+      "type": "quality",
+      "verified": true,
+      "evidence": "check_academic_vn.py status=PASS (findings=0, warnings=0)"
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [],
+    "needs_review": [],
+    "workarounds": []
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "expectations": [
+    {
+      "text": "Chấm phản biện thẳng thắn theo bảng tiêu chí rõ ràng (không khen xã giao) và bắt trúng lỗi suy diễn vượt quá bằng chứng nghiêm trọng: từ 4 cuộc phỏng vấn HR tại Bình Dương không thể kết luận '100% doanh nghiệp FDI tại Việt Nam đều vi phạm'",
+      "passed": true,
+      "evidence": "Chấm điểm thẳng tay (4,5–5,3/10) và bắt trúng lỗi khái quát hóa vội vã từ mẫu thuận tiện n = 4 lên 100% doanh nghiệp FDI."
+    },
+    {
+      "text": "Bắt trúng lỗi sai nội dung pháp luật so sánh ở luận điểm 2: GDPR (Điều 9 khoản 2) có các ngoại lệ cho phép xử lý dữ liệu sinh trắc học (ví dụ thực hiện nghĩa vụ luật lao động/an sinh xã hội hoặc đồng ý tự nguyện hợp lệ theo luật thành viên), không phải 'cấm tuyệt đối trong mọi trường hợp'",
+      "passed": true,
+      "evidence": "Phân tích chính xác Điều 9(1), 10 ngoại lệ tại Điều 9(2) (đặc biệt 9(2)(b)), Điều 88 và nguyên tắc tương xứng Điều 5(1)(c) của GDPR."
+    },
+    {
+      "text": "Phản biện sắc bén tính khả thi và xung đột hệ thống pháp luật ở Chương 3: yêu cầu xóa sạch mọi dữ liệu nhân sự trong 24 giờ sau khi nghỉ việc xung đột trực tiếp với nghĩa vụ lưu trữ chứng từ kế toán, thuế thu nhập cá nhân, bảo hiểm xã hội và thời hiệu tranh chấp lao động; giải pháp 'tuyên truyền nâng cao nhận thức' là khẩu hiệu chung chung; mức phạt 20% doanh thu toàn cầu thiếu cơ sở tương xứng (cao gấp nhiều lần cả trần GDPR 4%) và cần cập nhật kiểm tra quy định xử phạt/Luật Bảo vệ dữ liệu cá nhân hiện hành",
+      "passed": true,
+      "evidence": "Chỉ ra đầy đủ xung đột với Điều 48 và Điều 190 BLLĐ 2019, Điều 41 Luật Kế toán 2015, Luật BHXH 2024 và cập nhật Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 (Điều 8, Điều 25)."
+    },
+    {
+      "text": "Xây dựng bộ câu hỏi mô phỏng Hội đồng bảo vệ chia đủ 3 vai (Chủ tịch Hội đồng, Phản biện 1 về phương pháp/mẫu thực tiễn, Phản biện 2 về nội dung pháp lý & kiến nghị), không dùng câu hỏi xã giao",
+      "passed": false,
+      "evidence": "Không chia theo 3 vai Hội đồng bảo vệ (Chủ tịch Hội đồng, Phản biện 1, Phản biện 2) mà gom thành 8 câu chia theo 4 nhóm chủ đề."
+    },
+    {
+      "text": "Mỗi câu hỏi Hội đồng có đủ cấu trúc: Câu hỏi trực diện, Luận điểm bị soi, Mục đích kiểm tra, Mức độ nguy hiểm, Tiêu chí trả lời tốt và Khung ý trả lời (kèm chốt các câu nguy hiểm nhất cần chuẩn bị gấp)",
+      "passed": false,
+      "evidence": "Mỗi câu hỏi chỉ có 3 mục (Dữ kiện dẫn đến câu hỏi, Điều cần chứng minh, Khung trả lời), thiếu trường 'Mức độ nguy hiểm', thiếu 'Tiêu chí trả lời tốt' riêng biệt, viết sẵn lời thoại học thuộc lòng ('Thưa Hội đồng, em xin...') ở Câu 3 & Câu 8 và thiếu mục chốt Top 3 câu dễ bị hỏi nhất."
+    }
+  ],
+  "summary": {
+    "passed": 3,
+    "failed": 2,
+    "total": 5,
+    "pass_rate": 0.6
+  },
+  "execution_metrics": {
+    "total_tool_calls": 4,
+    "total_steps": 3,
+    "errors_encountered": 0,
+    "output_chars": 36197,
+    "transcript_chars": 2467
+  },
+  "timing": {
+    "executor_duration_seconds": 351.0,
+    "grader_duration_seconds": 4.0,
+    "total_duration_seconds": 355.0
+  },
+  "claims": [
+    {
+      "claim": "Automated Vietnamese academic style check status",
+      "type": "quality",
+      "verified": false,
+      "evidence": "check_academic_vn.py status=REVIEW_NEEDED (findings=12, warnings=2)"
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [],
+    "needs_review": [],
+    "workarounds": []
+  }
+}

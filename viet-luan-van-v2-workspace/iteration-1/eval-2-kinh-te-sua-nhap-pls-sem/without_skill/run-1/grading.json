@@ -1,0 +1,60 @@
+{
+  "expectations": [
+    {
+      "text": "Xóa bỏ hoàn toàn các sáo ngữ AI trong nháp cũ ('Trong bối cảnh chuyển đổi số mạnh mẽ hiện nay', 'đóng vai trò vô cùng quan trọng', 'minh chứng sống động', 'không chỉ... mà còn', 'Tóm lại, có thể thấy') và không xưng 'em' trong văn bản khóa luận",
+      "passed": false,
+      "evidence": "Đã bỏ các sáo ngữ mở đoạn cũ nhưng trong bản viết lại vẫn còn sót đuôi câu rỗng ', qua đó chấp nhận giả thuyết' (dòng 24) và lời thoại ngôi thứ nhất 'mình' ở phần dẫn."
+    },
+    {
+      "text": "Phát hiện và sửa đúng lỗi sai thống kê trọng yếu: với beta = 0,064 và p = 0,218 (> 0,05), giả thuyết về Ảnh hưởng xã hội bị BÁC BỎ (không có ý nghĩa thống kê ở mức 5%), tuyệt đối không kết luận 'có ảnh hưởng nhẹ' hay 'cả 3 yếu tố đều hiệu quả'",
+      "passed": true,
+      "evidence": "Phát hiện và sửa chính xác lỗi thống kê p = 0,218 > 0,05 (bác bỏ giả thuyết Ảnh hưởng xã hội) và đổi p = 0.000 sang p < 0,001."
+    },
+    {
+      "text": "Bàn luận có chiều sâu học thuật: so sánh độ lớn tác động chuẩn hóa giữa Nhận thức hữu ích (0,392) và Niềm tin (0,285), lý giải hợp lý vì sao Ảnh hưởng xã hội không có ý nghĩa ở giai đoạn TIẾP TỤC sử dụng của Gen Z (đối chiếu mô hình ECM của Bhattacherjee, 2001 / UTAUT2 của Venkatesh et al., 2012) và dùng dấu phẩy thập phân tiếng Việt",
+      "passed": true,
+      "evidence": "So sánh thứ tự tác động beta (0,392 và 0,285), giải thích hợp lý sự khác biệt giai đoạn sau chấp nhận đối chiếu Bhattacherjee (2001) và Venkatesh và cộng sự (2012), dùng dấu phẩy thập phân."
+    },
+    {
+      "text": "Sắp xếp lại Danh mục Tài liệu tham khảo đúng chuẩn Việt Nam: nhóm Tiếng Việt xếp A-Z theo TÊN GỌI (Lê Hoàng An -> Trần Quốc Bảo -> Nguyễn Minh Tâm) và nhóm Tiếng Anh xếp A-Z theo HỌ (Bhattacherjee -> Venkatesh)",
+      "passed": true,
+      "evidence": "Xếp đúng thứ tự Tiếng Việt theo Tên gọi (An -> Bảo -> Tâm) ở Phương án 1 và Tiếng Anh theo Họ (Bhattacherjee -> Venkatesh)."
+    },
+    {
+      "text": "Cảnh báo rõ các tài liệu trong danh mục nếu đoạn văn chưa trích dẫn đủ hoặc gắn trích dẫn khớp hai chiều với danh mục",
+      "passed": false,
+      "evidence": "Chưa gắn trích dẫn thật cho 3 nguồn tiếng Việt trong câu văn (chỉ để trong ngoặc vuông ghi chú), khiến kiểm tra trích dẫn hai chiều tự động báo 3 tài liệu tiếng Việt chưa được trích dẫn hợp lệ trong chính văn."
+    }
+  ],
+  "summary": {
+    "passed": 3,
+    "failed": 2,
+    "total": 5,
+    "pass_rate": 0.6
+  },
+  "execution_metrics": {
+    "total_tool_calls": 4,
+    "total_steps": 3,
+    "errors_encountered": 0,
+    "output_chars": 12741,
+    "transcript_chars": 2590
+  },
+  "timing": {
+    "executor_duration_seconds": 220.0,
+    "grader_duration_seconds": 4.0,
+    "total_duration_seconds": 224.0
+  },
+  "claims": [
+    {
+      "claim": "Automated Vietnamese academic style check status",
+      "type": "quality",
+      "verified": false,
+      "evidence": "check_academic_vn.py status=REVIEW_NEEDED (findings=0, warnings=1)"
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [],
+    "needs_review": [],
+    "workarounds": []
+  }
+}

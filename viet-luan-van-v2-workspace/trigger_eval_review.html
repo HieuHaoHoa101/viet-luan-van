@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eval Set Review - viet-luan-van-v2</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Lora', Georgia, serif; background: #faf9f5; padding: 2rem; color: #141413; }
+    h1 { font-family: 'Poppins', sans-serif; margin-bottom: 0.5rem; font-size: 1.5rem; }
+    .description { color: #b0aea5; margin-bottom: 1.5rem; font-style: italic; max-width: 900px; }
+    .controls { margin-bottom: 1rem; display: flex; gap: 0.5rem; }
+    .btn { font-family: 'Poppins', sans-serif; padding: 0.5rem 1rem; border: none; border-radius: 6px; cursor: pointer; font-size: 0.875rem; font-weight: 500; }
+    .btn-add { background: #6a9bcc; color: white; }
+    .btn-add:hover { background: #5889b8; }
+    .btn-export { background: #d97757; color: white; }
+    .btn-export:hover { background: #c4613f; }
+    table { width: 100%; max-width: 1100px; border-collapse: collapse; background: white; border-radius: 6px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    th { font-family: 'Poppins', sans-serif; background: #141413; color: #faf9f5; padding: 0.75rem 1rem; text-align: left; font-size: 0.875rem; }
+    td { padding: 0.75rem 1rem; border-bottom: 1px solid #e8e6dc; vertical-align: top; }
+    tr:nth-child(even) td { background: #faf9f5; }
+    tr:hover td { background: #f3f1ea; }
+    .section-header td { background: #e8e6dc; font-family: 'Poppins', sans-serif; font-weight: 500; font-size: 0.8rem; color: #141413; text-transform: uppercase; letter-spacing: 0.05em; }
+    .query-input { width: 100%; padding: 0.4rem; border: 1px solid #e8e6dc; border-radius: 4px; font-size: 0.875rem; font-family: 'Lora', Georgia, serif; resize: vertical; min-height: 60px; }
+    .query-input:focus { outline: none; border-color: #d97757; box-shadow: 0 0 0 2px rgba(217,119,87,0.15); }
+    .toggle { position: relative; display: inline-block; width: 44px; height: 24px; }
+    .toggle input { opacity: 0; width: 0; height: 0; }
+    .toggle .slider { position: absolute; inset: 0; background: #b0aea5; border-radius: 24px; cursor: pointer; transition: 0.2s; }
+    .toggle .slider::before { content: ""; position: absolute; width: 18px; height: 18px; left: 3px; bottom: 3px; background: white; border-radius: 50%; transition: 0.2s; }
+    .toggle input:checked + .slider { background: #d97757; }
+    .toggle input:checked + .slider::before { transform: translateX(20px); }
+    .btn-delete { background: #c44; color: white; padding: 0.3rem 0.6rem; border: none; border-radius: 4px; cursor: pointer; font-size: 0.75rem; font-family: 'Poppins', sans-serif; }
+    .btn-delete:hover { background: #a33; }
+    .summary { margin-top: 1rem; color: #b0aea5; font-size: 0.875rem; }
+  </style>
+</head>
+<body>
+  <h1>Eval Set Review: <span id="skill-name">viet-luan-van-v2</span></h1>
+  <p class="description">Current description: <span id="skill-desc">Hướng dẫn nghiên cứu, lập đề cương, tổng quan tài liệu, viết nháp, biên tập học thuật, kiểm định trích dẫn, định dạng Word/LaTeX và luyện bảo vệ Đồ án tốt nghiệp (ĐATN), Khóa luận tốt nghiệp (KLTN), Đề tài NCKH sinh viên và Luận văn Thạc sĩ cho mọi khối ngành tại Việt Nam (Kỹ thuật/CNTT, Kinh tế/Quản trị, KHXH/Luật, Định tính/Y sinh). Luôn dùng skill này khi người dùng nhờ chọn đề tài, đặt câu hỏi nghiên cứu, viết hoặc sửa Mở đầu, Lời cảm ơn, Tóm tắt song ngữ hay bất kỳ chương/mục nào (&quot;viết giúp mục 2.3&quot;, &quot;sửa chương 4&quot;), phân tích số liệu kiểm thử hoặc SPSS/SmartPLS/Stata, khử văn mẫu mùi AI, xử lý trùng lặp đạo văn (Turnitin, DoIT, KiemTraTaiLieu), rà khớp và xếp TLTK (IEEE, APA 7, Bộ GD&amp;ĐT), chấm phản biện, giải trình nhận xét GVHD/Hội đồng, căn chỉnh Word/PDF, soạn dàn ý slide hoặc luyện câu hỏi Hội đồng bảo vệ. Không dùng cho lập trình sửa bug thuần túy, bài tập nhỏ hoặc viết CV/email.</span></p>
+
+  <div class="controls">
+    <button class="btn btn-add" onclick="addRow()">+ Add Query</button>
+    <button class="btn btn-export" onclick="exportEvalSet()">Export Eval Set</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th style="width:65%">Query</th>
+        <th style="width:18%">Should Trigger</th>
+        <th style="width:10%">Actions</th>
+      </tr>
+    </thead>
+    <tbody id="eval-body"></tbody>
+  </table>
+
+  <p class="summary" id="summary"></p>
+
+  <script>
+    const EVAL_DATA = [{"query": "thầy hướng dẫn vừa trả file nhận xét quyển thuyết minh ĐATN của mình, bảo mục 2.4 lưu đồ thuật toán viết sơ sài quá toàn chữ kiểu AI, bạn đọc code trong src/services/order.ts rồi viết lại mục 2.4 giúp mình nhé", "should_trigger": true}, {"query": "mình đang làm khóa luận tốt nghiệp ngành tài chính ngân hàng ở NEU, chạy hồi quy FEM/REM trên Stata ra bảng kết quả rồi nhưng chưa biết biện luận sao cho lên được 8.5+, bạn xem file ket_qua_stata.txt rồi viết mục 4.3 giúp mình", "should_trigger": true}, {"query": "bài báo cáo NCKH sinh viên của nhóm em quét KiemTraTaiLieu của trường báo trùng 29% chủ yếu ở Chương 1 cơ sở lý thuyết, giờ sửa mấy đoạn bị bôi đỏ sao cho đúng chuẩn trích dẫn APA mà không bị vụn câu ạ?", "should_trigger": true}, {"query": "em học thạc sĩ quản lý giáo dục, mới nghĩ ra hướng nghiên cứu về năng lực số của giáo viên THPT miền núi phía Bắc mà mông lung quá chưa chốt được câu hỏi nghiên cứu với đề cương 3 chương, dẫn dắt giúp em với", "should_trigger": true}, {"query": "kiểm tra giúp mình danh mục tài liệu tham khảo cuối quyển luận văn xem xếp thứ tự tên tác giả tiếng Việt với tiếng Anh đúng quy định Bộ GD&ĐT chưa và có nguồn nào trong bài quên chưa liệt kê không", "should_trigger": true}, {"query": "tuần sau mình ra hội đồng bảo vệ KLTN ngành Luật thương mại quốc tế về giải quyết tranh chấp điện tử rồi, bạn đóng vai hội đồng 3 thầy cô hỏi xoáy vào các điểm yếu trong chương 2, chương 3 của mình để mình tập trả lời thử đi", "should_trigger": true}, {"query": "file Word báo cáo tốt nghiệp baocao_final_v4.docx của mình đang bị lỗi trang trắng trước hình 2.5 với mấy bảng phụ lục bị nhảy dòng xấu quá, rà lại bố cục khổ A4 lề trái 3cm phải 2cm và sửa giúp mình", "should_trigger": true}, {"query": "viết giúp mình phần Lời cảm ơn và Tóm tắt song ngữ Việt - Anh (khoảng 250 chữ) cho đồ án thiết kế hệ thống giám sát trạm sạc xe điện dùng ESP32 và MQTT, đừng mở đầu bằng 'Trong quá trình học tập...' nhé", "should_trigger": true}, {"query": "mình có 18 bài báo tải từ Scopus và tạp chí Kinh tế Phát triển về green marketing, giúp mình quét nhanh WHY - HOW - WHAT và lập ma trận tổng quan tài liệu để tìm khoảng trống nghiên cứu cho chương 1 luận văn thạc sĩ", "should_trigger": true}, {"query": "cô phản biện gửi 9 gạch đầu dòng góp ý bản nháp khóa luận của em, có 1 ý cô bảo khảo sát thêm 200 doanh nghiệp nữa mà tuần sau nộp quyển rồi không kịp, giúp em lập bảng giải trình chỉnh sửa và viết câu phản hồi khéo léo giữ nguyên phạm vi mẫu hiện tại", "should_trigger": true}, {"query": "trong dự án đồ án velour-smart-kiosk-iot của mình, API POST /api/orders đang bị lỗi 500 Internal Server Error khi truyền voucher null, bạn mở server.ts debug và viết unit test vitest fix lỗi này giúp mình", "should_trigger": false}, {"query": "viết giúp mình một email trang trọng bằng tiếng Việt và tiếng Anh xin giảng viên viết thư giới thiệu (letter of recommendation) để nộp hồ sơ học bổng thạc sĩ tại Đài Loan", "should_trigger": false}, {"query": "mình có file báo cáo doanh thu quý 3 của công ty bán lẻ (Q3_sales.xlsx), hãy viết script Python vẽ biểu đồ cột so sánh doanh số theo chi nhánh và xuất slide tổng kết họp giao ban thứ hai tới", "should_trigger": false}, {"query": "giải thích nhanh sự khác nhau giữa khóa bi quan (pessimistic locking) và khóa lạc quan (optimistic locking) trong PostgreSQL kèm 1 đoạn SQL ví dụ ngắn để mình đi phỏng vấn backend chiều nay", "should_trigger": false}, {"query": "hãy thiết kế lại giao diện trang chủ landing page giới thiệu sản phẩm thời trang của shop mình bằng Tailwind CSS cho sang trọng, tối giản và chuẩn responsive trên điện thoại", "should_trigger": false}, {"query": "dịch hợp đồng thuê văn phòng dài 6 trang này từ tiếng Việt sang tiếng Anh thương mại chuẩn pháp lý để bên đối tác Singapore ký kết", "should_trigger": false}, {"query": "giải giúp em bài tập về nhà môn Xác suất thống kê câu 4: cho biến ngẫu nhiên X phân phối chuẩn N(15, 4), tính xác suất P(12 <= X <= 18)", "should_trigger": false}, {"query": "tạo một cronjob hoặc lịch tự động mỗi sáng 8h đọc hộp thư Gmail của mình và tóm tắt các email quan trọng từ khách hàng thành danh sách việc cần làm", "should_trigger": false}, {"query": "sửa lại CV xin thực tập vị trí Data Analyst của mình sao cho qua được hệ thống lọc ATS và làm nổi bật 2 project phân tích dữ liệu cá nhân", "should_trigger": false}, {"query": "viết bài đăng fanpage Facebook khoảng 300 chữ giới thiệu khóa học luyện thi IELTS cấp tốc cho sinh viên năm cuối cần bằng ra trường, giọng trẻ trung bắt trend", "should_trigger": false}];
+
+    let evalItems = [...EVAL_DATA];
+
+    function render() {
+      const tbody = document.getElementById('eval-body');
+      tbody.innerHTML = '';
+
+      // Sort: should-trigger first, then should-not-trigger
+      const sorted = evalItems
+        .map((item, origIdx) => ({ ...item, origIdx }))
+        .sort((a, b) => (b.should_trigger ? 1 : 0) - (a.should_trigger ? 1 : 0));
+
+      let lastGroup = null;
+      sorted.forEach(item => {
+        const group = item.should_trigger ? 'trigger' : 'no-trigger';
+        if (group !== lastGroup) {
+          const headerRow = document.createElement('tr');
+          headerRow.className = 'section-header';
+          headerRow.innerHTML = `<td colspan="3">${item.should_trigger ? 'Should Trigger' : 'Should NOT Trigger'}</td>`;
+          tbody.appendChild(headerRow);
+          lastGroup = group;
+        }
+
+        const idx = item.origIdx;
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td><textarea class="query-input" onchange="updateQuery(${idx}, this.value)">${escapeHtml(item.query)}</textarea></td>
+          <td>
+            <label class="toggle">
+              <input type="checkbox" ${item.should_trigger ? 'checked' : ''} onchange="updateTrigger(${idx}, this.checked)">
+              <span class="slider"></span>
+            </label>
+            <span style="margin-left:8px;font-size:0.8rem;color:#b0aea5">${item.should_trigger ? 'Yes' : 'No'}</span>
+          </td>
+          <td><button class="btn-delete" onclick="deleteRow(${idx})">Delete</button></td>
+        `;
+        tbody.appendChild(tr);
+      });
+      updateSummary();
+    }
+
+    function escapeHtml(text) {
+      const div = document.createElement('div');
+      div.textContent = text;
+      return div.innerHTML;
+    }
+
+    function updateQuery(idx, value) { evalItems[idx].query = value; updateSummary(); }
+    function updateTrigger(idx, value) { evalItems[idx].should_trigger = value; render(); }
+    function deleteRow(idx) { evalItems.splice(idx, 1); render(); }
+
+    function addRow() {
+      evalItems.push({ query: '', should_trigger: true });
+      render();
+      const inputs = document.querySelectorAll('.query-input');
+      inputs[inputs.length - 1].focus();
+    }
+
+    function updateSummary() {
+      const trigger = evalItems.filter(i => i.should_trigger).length;
+      const noTrigger = evalItems.filter(i => !i.should_trigger).length;
+      document.getElementById('summary').textContent =
+        `${evalItems.length} queries total: ${trigger} should trigger, ${noTrigger} should not trigger`;
+    }
+
+    function exportEvalSet() {
+      const valid = evalItems.filter(i => i.query.trim() !== '');
+      const data = valid.map(i => ({ query: i.query.trim(), should_trigger: i.should_trigger }));
+      const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'eval_set.json';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    render();
+  </script>
+</body>
+</html>

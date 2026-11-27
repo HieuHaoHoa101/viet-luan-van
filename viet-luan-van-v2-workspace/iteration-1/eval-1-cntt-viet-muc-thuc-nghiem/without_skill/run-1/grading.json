@@ -1,0 +1,60 @@
+{
+  "expectations": [
+    {
+      "text": "Không mở đoạn bằng sáo ngữ thời cuộc ('Trong bối cảnh hiện nay', 'Với sự phát triển vượt bậc', 'Không thể phủ nhận') và không dùng cụm 'không chỉ... mà còn' hay 'đóng vai trò then chốt'",
+      "passed": false,
+      "evidence": "Mở đầu tệp bằng lời thoại trợ lý ('Dưới đây là bản nháp Mục 3.4... mình đề xuất...'), dùng danh sách gạch đầu dòng in đậm đầu mục ('- **Vi xử lý và bộ nhớ:**'), chuỗi 'Thứ nhất... Thứ hai...' và khuôn 'Một mặt... Mặt khác...'."
+    },
+    {
+      "text": "Giữ chính xác 100% các thông số kỹ thuật từ dữ kiện (POST /api/v1/bookings/hold, 50 VU p95 = 41,2 ms, 200 VU p95 = 164,7 ms, 6 yêu cầu mã 503 sau 150 ms, Core i5-12400F RAM 16 GB) và không tự bịa thêm số đo mới",
+      "passed": true,
+      "evidence": "Giữ đúng toàn bộ số đo kỹ thuật gốc (50 VU, 200 VU, 18,4 ms, 41,2 ms, 164,7 ms, 6 yêu cầu 503 sau 150 ms) và phát hiện điểm chênh tổng 206 phản hồi."
+    },
+    {
+      "text": "Trình bày bảng tổng hợp kết quả thực nghiệm có thêm cột phân tích tính toán (ví dụ tỷ lệ %, mức biến động/chênh lệch giữa 50 VU và 200 VU) và không ghi 'Nguồn: tác giả'",
+      "passed": false,
+      "evidence": "Bảng 3.x chỉ có 3 cột số thô (Chỉ số | 50 VU | 200 VU), thiếu hoàn toàn cột phân tích Chênh lệch / Tốc độ biến động (%) / Tỷ lệ (%)."
+    },
+    {
+      "text": "Phân tích đủ chiều sâu 4 lớp: cơ chế khóa SET NX PX, đánh đổi thiết kế (chấp nhận trả 503 khi quá hạn chờ để bảo toàn 0 đặt trùng), nguyên nhân suy giảm hiệu năng kèm giới hạn môi trường k6 chạy cùng máy chủ, và hướng khắc phục cụ thể",
+      "passed": false,
+      "evidence": "Có nêu đánh đổi 150 ms và giới hạn loopback/Kleppmann, nhưng Mục 3.4.3 chỉ dừng ở lưu ý giới hạn mà thiếu hướng khắc phục kỹ thuật cụ thể nối thẳng từ nguyên nhân nghẽn chờ khóa."
+    },
+    {
+      "text": "Trích dẫn đúng [1], [2] gắn với luận điểm riêng, tách bạch rõ phần BẢN NHÁP sạch ký hiệu thừa với phần GHI CHÚ KIỂM ĐỊNH cho tác giả (có nêu áp dụng Chuẩn mặc định ĐH Việt Nam do chưa có mẫu khoa)",
+      "passed": false,
+      "evidence": "Không tách khuôn đầu ra sạch lời dẫn trợ lý ở đầu bài và không xác lập rõ bộ thông số Chuẩn mặc định ĐH Việt Nam (khổ giấy, lề, font, quy tắc danh sách)."
+    }
+  ],
+  "summary": {
+    "passed": 1,
+    "failed": 4,
+    "total": 5,
+    "pass_rate": 0.2
+  },
+  "execution_metrics": {
+    "total_tool_calls": 4,
+    "total_steps": 3,
+    "errors_encountered": 0,
+    "output_chars": 8859,
+    "transcript_chars": 1644
+  },
+  "timing": {
+    "executor_duration_seconds": 170.0,
+    "grader_duration_seconds": 4.0,
+    "total_duration_seconds": 174.0
+  },
+  "claims": [
+    {
+      "claim": "Automated Vietnamese academic style check status",
+      "type": "quality",
+      "verified": false,
+      "evidence": "check_academic_vn.py status=REVIEW_NEEDED (findings=1, warnings=1)"
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [],
+    "needs_review": [],
+    "workarounds": []
+  }
+}

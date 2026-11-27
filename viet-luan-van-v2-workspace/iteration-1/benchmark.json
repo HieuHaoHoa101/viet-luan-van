@@ -1,0 +1,334 @@
+{
+  "metadata": {
+    "skill_name": "viet-luan-van-v2",
+    "skill_path": "D:\\DoAnTN\\.claude\\skills\\viet-luan-van-v2",
+    "executor_model": "Gemini 4 Carbon (Medium)",
+    "analyzer_model": "Gemini 4 Carbon (Medium)",
+    "timestamp": "2026-11-27T11:10:42Z",
+    "evals_run": [
+      1,
+      2,
+      3
+    ],
+    "runs_per_configuration": 1
+  },
+  "runs": [
+    {
+      "eval_id": 1,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 440.0,
+        "tokens": 10968,
+        "tool_calls": 6,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Không mở đoạn bằng sáo ngữ thời cuộc ('Trong bối cảnh hiện nay', 'Với sự phát triển vượt bậc', 'Không thể phủ nhận') và không dùng cụm 'không chỉ... mà còn' hay 'đóng vai trò then chốt'",
+          "passed": true,
+          "evidence": "check_academic_vn.py đạt PASS (0 lỗi cụm cấm/khuôn đối xứng/rò rỉ AI, 0 cảnh báo trình bày). Mở đoạn đi thẳng vào mục tiêu kiểm chứng tranh chấp ghế."
+        },
+        {
+          "text": "Giữ chính xác 100% các thông số kỹ thuật từ dữ kiện (POST /api/v1/bookings/hold, 50 VU p95 = 41,2 ms, 200 VU p95 = 164,7 ms, 6 yêu cầu mã 503 sau 150 ms, Core i5-12400F RAM 16 GB) và không tự bịa thêm số đo mới",
+          "passed": true,
+          "evidence": "Khớp chính xác 100% số đo: POST /api/v1/bookings/hold, Core i5-12400F, RAM 16 GB, Ubuntu 22.04, PostgreSQL 16, Redis 7.2; 50 VU (1 mã 201, 49 mã 409, p50 = 18,4 ms, p95 = 41,2 ms); 200 VU (p95 = 164,7 ms, 6 mã 503 sau 150 ms) và phát hiện thêm điểm cần đối chiếu tổng 206 phản hồi."
+        },
+        {
+          "text": "Trình bày bảng tổng hợp kết quả thực nghiệm có thêm cột phân tích tính toán (ví dụ tỷ lệ %, mức biến động/chênh lệch giữa 50 VU và 200 VU) và không ghi 'Nguồn: tác giả'",
+          "passed": true,
+          "evidence": "Bảng 3.4 có cột 'Chênh lệch / Biến động' (+150 VU / +300,0%; +123,5 ms / +299,8%) và cột 'Đánh giá kỹ thuật', dùng dấu '–' cho ô khuyết, không ghi 'Nguồn: tác giả'."
+        },
+        {
+          "text": "Phân tích đủ chiều sâu 4 lớp: cơ chế khóa SET NX PX, đánh đổi thiết kế (chấp nhận trả 503 khi quá hạn chờ để bảo toàn 0 đặt trùng), nguyên nhân suy giảm hiệu năng kèm giới hạn môi trường k6 chạy cùng máy chủ, và hướng khắc phục cụ thể",
+          "passed": true,
+          "evidence": "Đủ 4 lớp sâu: cơ chế SET NX PX, đánh đổi trả 503 sau 150 ms để bảo vệ vùng luồng, giải thích p95 = 164,7 ms > 150 ms kèm nhiễu CPU do k6 chạy chung máy, và hướng tối ưu bằng kiểm tra sớm cờ trạng thái / kịch bản Lua nguyên tử."
+        },
+        {
+          "text": "Trích dẫn đúng [1], [2] gắn với luận điểm riêng, tách bạch rõ phần BẢN NHÁP sạch ký hiệu thừa với phần GHI CHÚ KIỂM ĐỊNH cho tác giả (có nêu áp dụng Chuẩn mặc định ĐH Việt Nam do chưa có mẫu khoa)",
+          "passed": true,
+          "evidence": "check_citations_vn.py đạt PASS (khớp 2/2 nguồn IEEE [1], [2]); tách rõ khối 'BẢN NHÁP: Mục 3.4' và 'GHI CHÚ KIỂM ĐỊNH CHO TÁC GIẢ' nêu rõ áp dụng Chuẩn mặc định ĐH Việt Nam."
+        }
+      ],
+      "notes": [],
+      "eval_name": "Eval 1: CNTT — Viết Mục 3.4 từ log đo tải k6 & Redis"
+    },
+    {
+      "eval_id": 2,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 430.0,
+        "tokens": 13076,
+        "tool_calls": 6,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Xóa bỏ hoàn toàn các sáo ngữ AI trong nháp cũ ('Trong bối cảnh chuyển đổi số mạnh mẽ hiện nay', 'đóng vai trò vô cùng quan trọng', 'minh chứng sống động', 'không chỉ... mà còn', 'Tóm lại, có thể thấy') và không xưng 'em' trong văn bản khóa luận",
+          "passed": true,
+          "evidence": "check_academic_vn.py đạt PASS (0 sáo ngữ AI, 0 ngôi xưng 'em', 0 cảnh báo viết tắt). Mọi câu sáo rỗng trong nháp gốc đã được loại bỏ hoàn toàn."
+        },
+        {
+          "text": "Phát hiện và sửa đúng lỗi sai thống kê trọng yếu: với beta = 0,064 và p = 0,218 (> 0,05), giả thuyết về Ảnh hưởng xã hội bị BÁC BỎ (không có ý nghĩa thống kê ở mức 5%), tuyệt đối không kết luận 'có ảnh hưởng nhẹ' hay 'cả 3 yếu tố đều hiệu quả'",
+          "passed": true,
+          "evidence": "Chẩn đoán chính xác p = 0,218 > 0,05 là bác bỏ giả thuyết về Ảnh hưởng xã hội (không được kết luận 'ảnh hưởng nhẹ'), đồng thời sửa p = 0.000 thành p < 0,001."
+        },
+        {
+          "text": "Bàn luận có chiều sâu học thuật: so sánh độ lớn tác động chuẩn hóa giữa Nhận thức hữu ích (0,392) và Niềm tin (0,285), lý giải hợp lý vì sao Ảnh hưởng xã hội không có ý nghĩa ở giai đoạn TIẾP TỤC sử dụng của Gen Z (đối chiếu mô hình ECM của Bhattacherjee, 2001 / UTAUT2 của Venkatesh et al., 2012) và dùng dấu phẩy thập phân tiếng Việt",
+          "passed": true,
+          "evidence": "Lập Bảng 4.X chuẩn PLS-SEM, so sánh thứ bậc beta (0,392 > 0,285), giải thích sâu hành vi sau chấp nhận (post-adoption) của Gen Z tại Hà Nội đối chiếu ECM của Bhattacherjee (2001) và UTAUT2 của Venkatesh và cộng sự (2012), đồng bộ dấu phẩy thập phân."
+        },
+        {
+          "text": "Sắp xếp lại Danh mục Tài liệu tham khảo đúng chuẩn Việt Nam: nhóm Tiếng Việt xếp A-Z theo TÊN GỌI (Lê Hoàng An -> Trần Quốc Bảo -> Nguyễn Minh Tâm) và nhóm Tiếng Anh xếp A-Z theo HỌ (Bhattacherjee -> Venkatesh)",
+          "passed": true,
+          "evidence": "check_citations_vn.py xác nhận 0 lỗi sắp xếp: Tiếng Việt xếp đúng A–Z theo Tên gọi (Lê Hoàng An -> Trần Quốc Bảo -> Nguyễn Minh Tâm), Tiếng Anh xếp đúng A–Z theo Họ (Bhattacherjee -> Venkatesh)."
+        },
+        {
+          "text": "Cảnh báo rõ các tài liệu trong danh mục nếu đoạn văn chưa trích dẫn đủ hoặc gắn trích dẫn khớp hai chiều với danh mục",
+          "passed": true,
+          "evidence": "check_citations_vn.py đạt PASS: khớp hai chiều 5/5 trích dẫn APA trong bài với 5 mục trong Danh mục TLTK và có cảnh báo kiểm tra thêm CR, AVE, HTMT, VIF."
+        }
+      ],
+      "notes": [],
+      "eval_name": "Eval 2: Kinh tế — Sửa nháp PLS-SEM Chương 4 & Xếp TLTK"
+    },
+    {
+      "eval_id": 3,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 622.0,
+        "tokens": 61670,
+        "tool_calls": 6,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Chấm phản biện thẳng thắn theo bảng tiêu chí rõ ràng (không khen xã giao) và bắt trúng lỗi suy diễn vượt quá bằng chứng nghiêm trọng: từ 4 cuộc phỏng vấn HR tại Bình Dương không thể kết luận '100% doanh nghiệp FDI tại Việt Nam đều vi phạm'",
+          "passed": true,
+          "evidence": "Lập Bảng chấm phản biện 5 trục thang 10 thẳng thắn (kèm 5 phép thử Devil's Advocate) và bắt chính xác lỗi suy diễn quy nạp quá bằng chứng (FM3: n = 4 HR Bình Dương -> 100% DN FDI)."
+        },
+        {
+          "text": "Bắt trúng lỗi sai nội dung pháp luật so sánh ở luận điểm 2: GDPR (Điều 9 khoản 2) có các ngoại lệ cho phép xử lý dữ liệu sinh trắc học (ví dụ thực hiện nghĩa vụ luật lao động/an sinh xã hội hoặc đồng ý tự nguyện hợp lệ theo luật thành viên), không phải 'cấm tuyệt đối trong mọi trường hợp'",
+          "passed": true,
+          "evidence": "Chỉ rõ sai lệch tại Điều 9(2) (điểm b về luật lao động/an sinh xã hội), Điều 9(4) và Điều 88 GDPR + thực tiễn xử lý tính tương xứng của CNIL."
+        },
+        {
+          "text": "Phản biện sắc bén tính khả thi và xung đột hệ thống pháp luật ở Chương 3: yêu cầu xóa sạch mọi dữ liệu nhân sự trong 24 giờ sau khi nghỉ việc xung đột trực tiếp với nghĩa vụ lưu trữ chứng từ kế toán, thuế thu nhập cá nhân, bảo hiểm xã hội và thời hiệu tranh chấp lao động; giải pháp 'tuyên truyền nâng cao nhận thức' là khẩu hiệu chung chung; mức phạt 20% doanh thu toàn cầu thiếu cơ sở tương xứng (cao gấp nhiều lần cả trần GDPR 4%) và cần cập nhật kiểm tra quy định xử phạt/Luật Bảo vệ dữ liệu cá nhân hiện hành",
+          "passed": true,
+          "evidence": "Phân tích sắc bén xung đột với Điều 41 Luật Kế toán 2015 (10 năm), Điều 190 BLLĐ 2019 (1 năm), Thông tư 10/2022/TT-BNV, đồng thời cập nhật trực tiếp Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 (Điều 8 trần phạt 5% doanh thu / 3 tỷ đồng và Điều 25 dữ liệu NLĐ)."
+        },
+        {
+          "text": "Xây dựng bộ câu hỏi mô phỏng Hội đồng bảo vệ chia đủ 3 vai (Chủ tịch Hội đồng, Phản biện 1 về phương pháp/mẫu thực tiễn, Phản biện 2 về nội dung pháp lý & kiến nghị), không dùng câu hỏi xã giao",
+          "passed": true,
+          "evidence": "Mô phỏng đúng cơ cấu Hội đồng bảo vệ 3 vai độc lập: Chủ tịch Hội đồng (5 câu), Ủy viên Phản biện 1 (5 câu), Ủy viên Phản biện 2 (5 câu) = 15 câu hỏi chất vấn trực diện."
+        },
+        {
+          "text": "Mỗi câu hỏi Hội đồng có đủ cấu trúc: Câu hỏi trực diện, Luận điểm bị soi, Mục đích kiểm tra, Mức độ nguy hiểm, Tiêu chí trả lời tốt và Khung ý trả lời (kèm chốt các câu nguy hiểm nhất cần chuẩn bị gấp)",
+          "passed": true,
+          "evidence": "Mỗi câu trong cả 15 câu đều có đủ 6 trường chuẩn (Câu hỏi, Đoạn bị soi, Mục đích kiểm tra, Mức độ nguy hiểm, Tiêu chí trả lời ăn điểm, Khung trả lời bám bằng chứng) kèm Top 3 câu nguy hiểm nhất và 3 tài liệu/minh chứng cần chuẩn bị gấp."
+        }
+      ],
+      "notes": [],
+      "eval_name": "Eval 3: Luật Kinh tế — Chấm phản biện & 15 câu hỏi Hội đồng"
+    },
+    {
+      "eval_id": 1,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.2,
+        "passed": 1,
+        "failed": 4,
+        "total": 5,
+        "time_seconds": 174.0,
+        "tokens": 8859,
+        "tool_calls": 4,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Không mở đoạn bằng sáo ngữ thời cuộc ('Trong bối cảnh hiện nay', 'Với sự phát triển vượt bậc', 'Không thể phủ nhận') và không dùng cụm 'không chỉ... mà còn' hay 'đóng vai trò then chốt'",
+          "passed": false,
+          "evidence": "Mở đầu tệp bằng lời thoại trợ lý ('Dưới đây là bản nháp Mục 3.4... mình đề xuất...'), dùng danh sách gạch đầu dòng in đậm đầu mục ('- **Vi xử lý và bộ nhớ:**'), chuỗi 'Thứ nhất... Thứ hai...' và khuôn 'Một mặt... Mặt khác...'."
+        },
+        {
+          "text": "Giữ chính xác 100% các thông số kỹ thuật từ dữ kiện (POST /api/v1/bookings/hold, 50 VU p95 = 41,2 ms, 200 VU p95 = 164,7 ms, 6 yêu cầu mã 503 sau 150 ms, Core i5-12400F RAM 16 GB) và không tự bịa thêm số đo mới",
+          "passed": true,
+          "evidence": "Giữ đúng toàn bộ số đo kỹ thuật gốc (50 VU, 200 VU, 18,4 ms, 41,2 ms, 164,7 ms, 6 yêu cầu 503 sau 150 ms) và phát hiện điểm chênh tổng 206 phản hồi."
+        },
+        {
+          "text": "Trình bày bảng tổng hợp kết quả thực nghiệm có thêm cột phân tích tính toán (ví dụ tỷ lệ %, mức biến động/chênh lệch giữa 50 VU và 200 VU) và không ghi 'Nguồn: tác giả'",
+          "passed": false,
+          "evidence": "Bảng 3.x chỉ có 3 cột số thô (Chỉ số | 50 VU | 200 VU), thiếu hoàn toàn cột phân tích Chênh lệch / Tốc độ biến động (%) / Tỷ lệ (%)."
+        },
+        {
+          "text": "Phân tích đủ chiều sâu 4 lớp: cơ chế khóa SET NX PX, đánh đổi thiết kế (chấp nhận trả 503 khi quá hạn chờ để bảo toàn 0 đặt trùng), nguyên nhân suy giảm hiệu năng kèm giới hạn môi trường k6 chạy cùng máy chủ, và hướng khắc phục cụ thể",
+          "passed": false,
+          "evidence": "Có nêu đánh đổi 150 ms và giới hạn loopback/Kleppmann, nhưng Mục 3.4.3 chỉ dừng ở lưu ý giới hạn mà thiếu hướng khắc phục kỹ thuật cụ thể nối thẳng từ nguyên nhân nghẽn chờ khóa."
+        },
+        {
+          "text": "Trích dẫn đúng [1], [2] gắn với luận điểm riêng, tách bạch rõ phần BẢN NHÁP sạch ký hiệu thừa với phần GHI CHÚ KIỂM ĐỊNH cho tác giả (có nêu áp dụng Chuẩn mặc định ĐH Việt Nam do chưa có mẫu khoa)",
+          "passed": false,
+          "evidence": "Không tách khuôn đầu ra sạch lời dẫn trợ lý ở đầu bài và không xác lập rõ bộ thông số Chuẩn mặc định ĐH Việt Nam (khổ giấy, lề, font, quy tắc danh sách)."
+        }
+      ],
+      "notes": [],
+      "eval_name": "Eval 1: CNTT — Viết Mục 3.4 từ log đo tải k6 & Redis"
+    },
+    {
+      "eval_id": 2,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.6,
+        "passed": 3,
+        "failed": 2,
+        "total": 5,
+        "time_seconds": 224.0,
+        "tokens": 12741,
+        "tool_calls": 4,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Xóa bỏ hoàn toàn các sáo ngữ AI trong nháp cũ ('Trong bối cảnh chuyển đổi số mạnh mẽ hiện nay', 'đóng vai trò vô cùng quan trọng', 'minh chứng sống động', 'không chỉ... mà còn', 'Tóm lại, có thể thấy') và không xưng 'em' trong văn bản khóa luận",
+          "passed": false,
+          "evidence": "Đã bỏ các sáo ngữ mở đoạn cũ nhưng trong bản viết lại vẫn còn sót đuôi câu rỗng ', qua đó chấp nhận giả thuyết' (dòng 24) và lời thoại ngôi thứ nhất 'mình' ở phần dẫn."
+        },
+        {
+          "text": "Phát hiện và sửa đúng lỗi sai thống kê trọng yếu: với beta = 0,064 và p = 0,218 (> 0,05), giả thuyết về Ảnh hưởng xã hội bị BÁC BỎ (không có ý nghĩa thống kê ở mức 5%), tuyệt đối không kết luận 'có ảnh hưởng nhẹ' hay 'cả 3 yếu tố đều hiệu quả'",
+          "passed": true,
+          "evidence": "Phát hiện và sửa chính xác lỗi thống kê p = 0,218 > 0,05 (bác bỏ giả thuyết Ảnh hưởng xã hội) và đổi p = 0.000 sang p < 0,001."
+        },
+        {
+          "text": "Bàn luận có chiều sâu học thuật: so sánh độ lớn tác động chuẩn hóa giữa Nhận thức hữu ích (0,392) và Niềm tin (0,285), lý giải hợp lý vì sao Ảnh hưởng xã hội không có ý nghĩa ở giai đoạn TIẾP TỤC sử dụng của Gen Z (đối chiếu mô hình ECM của Bhattacherjee, 2001 / UTAUT2 của Venkatesh et al., 2012) và dùng dấu phẩy thập phân tiếng Việt",
+          "passed": true,
+          "evidence": "So sánh thứ tự tác động beta (0,392 và 0,285), giải thích hợp lý sự khác biệt giai đoạn sau chấp nhận đối chiếu Bhattacherjee (2001) và Venkatesh và cộng sự (2012), dùng dấu phẩy thập phân."
+        },
+        {
+          "text": "Sắp xếp lại Danh mục Tài liệu tham khảo đúng chuẩn Việt Nam: nhóm Tiếng Việt xếp A-Z theo TÊN GỌI (Lê Hoàng An -> Trần Quốc Bảo -> Nguyễn Minh Tâm) và nhóm Tiếng Anh xếp A-Z theo HỌ (Bhattacherjee -> Venkatesh)",
+          "passed": true,
+          "evidence": "Xếp đúng thứ tự Tiếng Việt theo Tên gọi (An -> Bảo -> Tâm) ở Phương án 1 và Tiếng Anh theo Họ (Bhattacherjee -> Venkatesh)."
+        },
+        {
+          "text": "Cảnh báo rõ các tài liệu trong danh mục nếu đoạn văn chưa trích dẫn đủ hoặc gắn trích dẫn khớp hai chiều với danh mục",
+          "passed": false,
+          "evidence": "Chưa gắn trích dẫn thật cho 3 nguồn tiếng Việt trong câu văn (chỉ để trong ngoặc vuông ghi chú), khiến kiểm tra trích dẫn hai chiều tự động báo 3 tài liệu tiếng Việt chưa được trích dẫn hợp lệ trong chính văn."
+        }
+      ],
+      "notes": [],
+      "eval_name": "Eval 2: Kinh tế — Sửa nháp PLS-SEM Chương 4 & Xếp TLTK"
+    },
+    {
+      "eval_id": 3,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.6,
+        "passed": 3,
+        "failed": 2,
+        "total": 5,
+        "time_seconds": 355.0,
+        "tokens": 36197,
+        "tool_calls": 4,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Chấm phản biện thẳng thắn theo bảng tiêu chí rõ ràng (không khen xã giao) và bắt trúng lỗi suy diễn vượt quá bằng chứng nghiêm trọng: từ 4 cuộc phỏng vấn HR tại Bình Dương không thể kết luận '100% doanh nghiệp FDI tại Việt Nam đều vi phạm'",
+          "passed": true,
+          "evidence": "Chấm điểm thẳng tay (4,5–5,3/10) và bắt trúng lỗi khái quát hóa vội vã từ mẫu thuận tiện n = 4 lên 100% doanh nghiệp FDI."
+        },
+        {
+          "text": "Bắt trúng lỗi sai nội dung pháp luật so sánh ở luận điểm 2: GDPR (Điều 9 khoản 2) có các ngoại lệ cho phép xử lý dữ liệu sinh trắc học (ví dụ thực hiện nghĩa vụ luật lao động/an sinh xã hội hoặc đồng ý tự nguyện hợp lệ theo luật thành viên), không phải 'cấm tuyệt đối trong mọi trường hợp'",
+          "passed": true,
+          "evidence": "Phân tích chính xác Điều 9(1), 10 ngoại lệ tại Điều 9(2) (đặc biệt 9(2)(b)), Điều 88 và nguyên tắc tương xứng Điều 5(1)(c) của GDPR."
+        },
+        {
+          "text": "Phản biện sắc bén tính khả thi và xung đột hệ thống pháp luật ở Chương 3: yêu cầu xóa sạch mọi dữ liệu nhân sự trong 24 giờ sau khi nghỉ việc xung đột trực tiếp với nghĩa vụ lưu trữ chứng từ kế toán, thuế thu nhập cá nhân, bảo hiểm xã hội và thời hiệu tranh chấp lao động; giải pháp 'tuyên truyền nâng cao nhận thức' là khẩu hiệu chung chung; mức phạt 20% doanh thu toàn cầu thiếu cơ sở tương xứng (cao gấp nhiều lần cả trần GDPR 4%) và cần cập nhật kiểm tra quy định xử phạt/Luật Bảo vệ dữ liệu cá nhân hiện hành",
+          "passed": true,
+          "evidence": "Chỉ ra đầy đủ xung đột với Điều 48 và Điều 190 BLLĐ 2019, Điều 41 Luật Kế toán 2015, Luật BHXH 2024 và cập nhật Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 (Điều 8, Điều 25)."
+        },
+        {
+          "text": "Xây dựng bộ câu hỏi mô phỏng Hội đồng bảo vệ chia đủ 3 vai (Chủ tịch Hội đồng, Phản biện 1 về phương pháp/mẫu thực tiễn, Phản biện 2 về nội dung pháp lý & kiến nghị), không dùng câu hỏi xã giao",
+          "passed": false,
+          "evidence": "Không chia theo 3 vai Hội đồng bảo vệ (Chủ tịch Hội đồng, Phản biện 1, Phản biện 2) mà gom thành 8 câu chia theo 4 nhóm chủ đề."
+        },
+        {
+          "text": "Mỗi câu hỏi Hội đồng có đủ cấu trúc: Câu hỏi trực diện, Luận điểm bị soi, Mục đích kiểm tra, Mức độ nguy hiểm, Tiêu chí trả lời tốt và Khung ý trả lời (kèm chốt các câu nguy hiểm nhất cần chuẩn bị gấp)",
+          "passed": false,
+          "evidence": "Mỗi câu hỏi chỉ có 3 mục (Dữ kiện dẫn đến câu hỏi, Điều cần chứng minh, Khung trả lời), thiếu trường 'Mức độ nguy hiểm', thiếu 'Tiêu chí trả lời tốt' riêng biệt, viết sẵn lời thoại học thuộc lòng ('Thưa Hội đồng, em xin...') ở Câu 3 & Câu 8 và thiếu mục chốt Top 3 câu dễ bị hỏi nhất."
+        }
+      ],
+      "notes": [],
+      "eval_name": "Eval 3: Luật Kinh tế — Chấm phản biện & 15 câu hỏi Hội đồng"
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 497.3333,
+        "stddev": 108.0802,
+        "min": 430.0,
+        "max": 622.0
+      },
+      "tokens": {
+        "mean": 28571.3333,
+        "stddev": 28683.6577,
+        "min": 10968,
+        "max": 61670
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.4667,
+        "stddev": 0.2309,
+        "min": 0.2,
+        "max": 0.6
+      },
+      "time_seconds": {
+        "mean": 251.0,
+        "stddev": 93.4719,
+        "min": 174.0,
+        "max": 355.0
+      },
+      "tokens": {
+        "mean": 19265.6667,
+        "stddev": 14790.8762,
+        "min": 8859,
+        "max": 36197
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.53",
+      "time_seconds": "+246.3",
+      "tokens": "+9306"
+    }
+  },
+  "notes": [
+    "Baseline ('without_skill' badge) chạy trên bản chụp viet-luan-van-v2 cũ (163 dòng) trước khi nâng cấp; 'with_skill' chạy trên bản viet-luan-van-v2 mới hợp nhất viet-luan-van + academic-research-skills + 3 Python scripts kiểm định.",
+    "Tỷ lệ đạt kỳ vọng tăng từ 46,7% (7/15 tiêu chí ở bản cũ) lên 100,0% (15/15 tiêu chí ở bản mới, delta +0.53).",
+    "Khác biệt lớn nhất nằm ở: (1) loại bỏ triệt để sáo ngữ/đuôi câu AI nhờ check_academic_vn.py, (2) bảng số liệu có cột Chênh lệch/Biến động và khung phân tích 4 lớp (7->9 điểm), (3) kiểm khớp trích dẫn 2 chiều bằng check_citations_vn.py, và (4) cấu trúc Hội đồng bảo vệ 3 vai x 5 câu x 6 trường.",
+    "Thời gian thực thi trung bình của bản mới cao hơn (+245,7s) do thực hiện thêm bước tự kiểm định bằng Python scripts và triển khai đầy đủ 15 câu hỏi Hội đồng có khung viết lại mẫu."
+  ]
+}

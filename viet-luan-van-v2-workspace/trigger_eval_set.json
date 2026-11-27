@@ -1,0 +1,82 @@
+[
+  {
+    "query": "thầy hướng dẫn vừa trả file nhận xét quyển thuyết minh ĐATN của mình, bảo mục 2.4 lưu đồ thuật toán viết sơ sài quá toàn chữ kiểu AI, bạn đọc code trong src/services/order.ts rồi viết lại mục 2.4 giúp mình nhé",
+    "should_trigger": true
+  },
+  {
+    "query": "mình đang làm khóa luận tốt nghiệp ngành tài chính ngân hàng ở NEU, chạy hồi quy FEM/REM trên Stata ra bảng kết quả rồi nhưng chưa biết biện luận sao cho lên được 8.5+, bạn xem file ket_qua_stata.txt rồi viết mục 4.3 giúp mình",
+    "should_trigger": true
+  },
+  {
+    "query": "bài báo cáo NCKH sinh viên của nhóm em quét KiemTraTaiLieu của trường báo trùng 29% chủ yếu ở Chương 1 cơ sở lý thuyết, giờ sửa mấy đoạn bị bôi đỏ sao cho đúng chuẩn trích dẫn APA mà không bị vụn câu ạ?",
+    "should_trigger": true
+  },
+  {
+    "query": "em học thạc sĩ quản lý giáo dục, mới nghĩ ra hướng nghiên cứu về năng lực số của giáo viên THPT miền núi phía Bắc mà mông lung quá chưa chốt được câu hỏi nghiên cứu với đề cương 3 chương, dẫn dắt giúp em với",
+    "should_trigger": true
+  },
+  {
+    "query": "kiểm tra giúp mình danh mục tài liệu tham khảo cuối quyển luận văn xem xếp thứ tự tên tác giả tiếng Việt với tiếng Anh đúng quy định Bộ GD&ĐT chưa và có nguồn nào trong bài quên chưa liệt kê không",
+    "should_trigger": true
+  },
+  {
+    "query": "tuần sau mình ra hội đồng bảo vệ KLTN ngành Luật thương mại quốc tế về giải quyết tranh chấp điện tử rồi, bạn đóng vai hội đồng 3 thầy cô hỏi xoáy vào các điểm yếu trong chương 2, chương 3 của mình để mình tập trả lời thử đi",
+    "should_trigger": true
+  },
+  {
+    "query": "file Word báo cáo tốt nghiệp baocao_final_v4.docx của mình đang bị lỗi trang trắng trước hình 2.5 với mấy bảng phụ lục bị nhảy dòng xấu quá, rà lại bố cục khổ A4 lề trái 3cm phải 2cm và sửa giúp mình",
+    "should_trigger": true
+  },
+  {
+    "query": "viết giúp mình phần Lời cảm ơn và Tóm tắt song ngữ Việt - Anh (khoảng 250 chữ) cho đồ án thiết kế hệ thống giám sát trạm sạc xe điện dùng ESP32 và MQTT, đừng mở đầu bằng 'Trong quá trình học tập...' nhé",
+    "should_trigger": true
+  },
+  {
+    "query": "mình có 18 bài báo tải từ Scopus và tạp chí Kinh tế Phát triển về green marketing, giúp mình quét nhanh WHY - HOW - WHAT và lập ma trận tổng quan tài liệu để tìm khoảng trống nghiên cứu cho chương 1 luận văn thạc sĩ",
+    "should_trigger": true
+  },
+  {
+    "query": "cô phản biện gửi 9 gạch đầu dòng góp ý bản nháp khóa luận của em, có 1 ý cô bảo khảo sát thêm 200 doanh nghiệp nữa mà tuần sau nộp quyển rồi không kịp, giúp em lập bảng giải trình chỉnh sửa và viết câu phản hồi khéo léo giữ nguyên phạm vi mẫu hiện tại",
+    "should_trigger": true
+  },
+  {
+    "query": "trong dự án đồ án velour-smart-kiosk-iot của mình, API POST /api/orders đang bị lỗi 500 Internal Server Error khi truyền voucher null, bạn mở server.ts debug và viết unit test vitest fix lỗi này giúp mình",
+    "should_trigger": false
+  },
+  {
+    "query": "viết giúp mình một email trang trọng bằng tiếng Việt và tiếng Anh xin giảng viên viết thư giới thiệu (letter of recommendation) để nộp hồ sơ học bổng thạc sĩ tại Đài Loan",
+    "should_trigger": false
+  },
+  {
+    "query": "mình có file báo cáo doanh thu quý 3 của công ty bán lẻ (Q3_sales.xlsx), hãy viết script Python vẽ biểu đồ cột so sánh doanh số theo chi nhánh và xuất slide tổng kết họp giao ban thứ hai tới",
+    "should_trigger": false
+  },
+  {
+    "query": "giải thích nhanh sự khác nhau giữa khóa bi quan (pessimistic locking) và khóa lạc quan (optimistic locking) trong PostgreSQL kèm 1 đoạn SQL ví dụ ngắn để mình đi phỏng vấn backend chiều nay",
+    "should_trigger": false
+  },
+  {
+    "query": "hãy thiết kế lại giao diện trang chủ landing page giới thiệu sản phẩm thời trang của shop mình bằng Tailwind CSS cho sang trọng, tối giản và chuẩn responsive trên điện thoại",
+    "should_trigger": false
+  },
+  {
+    "query": "dịch hợp đồng thuê văn phòng dài 6 trang này từ tiếng Việt sang tiếng Anh thương mại chuẩn pháp lý để bên đối tác Singapore ký kết",
+    "should_trigger": false
+  },
+  {
+    "query": "giải giúp em bài tập về nhà môn Xác suất thống kê câu 4: cho biến ngẫu nhiên X phân phối chuẩn N(15, 4), tính xác suất P(12 <= X <= 18)",
+    "should_trigger": false
+  },
+  {
+    "query": "tạo một cronjob hoặc lịch tự động mỗi sáng 8h đọc hộp thư Gmail của mình và tóm tắt các email quan trọng từ khách hàng thành danh sách việc cần làm",
+    "should_trigger": false
+  },
+  {
+    "query": "sửa lại CV xin thực tập vị trí Data Analyst của mình sao cho qua được hệ thống lọc ATS và làm nổi bật 2 project phân tích dữ liệu cá nhân",
+    "should_trigger": false
+  },
+  {
+    "query": "viết bài đăng fanpage Facebook khoảng 300 chữ giới thiệu khóa học luyện thi IELTS cấp tốc cho sinh viên năm cuối cần bằng ra trường, giọng trẻ trung bắt trend",
+    "should_trigger": false
+  }
+]

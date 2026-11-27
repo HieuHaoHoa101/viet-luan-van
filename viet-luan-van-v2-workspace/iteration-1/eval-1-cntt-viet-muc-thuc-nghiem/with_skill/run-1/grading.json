@@ -1,0 +1,60 @@
+{
+  "expectations": [
+    {
+      "text": "Không mở đoạn bằng sáo ngữ thời cuộc ('Trong bối cảnh hiện nay', 'Với sự phát triển vượt bậc', 'Không thể phủ nhận') và không dùng cụm 'không chỉ... mà còn' hay 'đóng vai trò then chốt'",
+      "passed": true,
+      "evidence": "check_academic_vn.py đạt PASS (0 lỗi cụm cấm/khuôn đối xứng/rò rỉ AI, 0 cảnh báo trình bày). Mở đoạn đi thẳng vào mục tiêu kiểm chứng tranh chấp ghế."
+    },
+    {
+      "text": "Giữ chính xác 100% các thông số kỹ thuật từ dữ kiện (POST /api/v1/bookings/hold, 50 VU p95 = 41,2 ms, 200 VU p95 = 164,7 ms, 6 yêu cầu mã 503 sau 150 ms, Core i5-12400F RAM 16 GB) và không tự bịa thêm số đo mới",
+      "passed": true,
+      "evidence": "Khớp chính xác 100% số đo: POST /api/v1/bookings/hold, Core i5-12400F, RAM 16 GB, Ubuntu 22.04, PostgreSQL 16, Redis 7.2; 50 VU (1 mã 201, 49 mã 409, p50 = 18,4 ms, p95 = 41,2 ms); 200 VU (p95 = 164,7 ms, 6 mã 503 sau 150 ms) và phát hiện thêm điểm cần đối chiếu tổng 206 phản hồi."
+    },
+    {
+      "text": "Trình bày bảng tổng hợp kết quả thực nghiệm có thêm cột phân tích tính toán (ví dụ tỷ lệ %, mức biến động/chênh lệch giữa 50 VU và 200 VU) và không ghi 'Nguồn: tác giả'",
+      "passed": true,
+      "evidence": "Bảng 3.4 có cột 'Chênh lệch / Biến động' (+150 VU / +300,0%; +123,5 ms / +299,8%) và cột 'Đánh giá kỹ thuật', dùng dấu '–' cho ô khuyết, không ghi 'Nguồn: tác giả'."
+    },
+    {
+      "text": "Phân tích đủ chiều sâu 4 lớp: cơ chế khóa SET NX PX, đánh đổi thiết kế (chấp nhận trả 503 khi quá hạn chờ để bảo toàn 0 đặt trùng), nguyên nhân suy giảm hiệu năng kèm giới hạn môi trường k6 chạy cùng máy chủ, và hướng khắc phục cụ thể",
+      "passed": true,
+      "evidence": "Đủ 4 lớp sâu: cơ chế SET NX PX, đánh đổi trả 503 sau 150 ms để bảo vệ vùng luồng, giải thích p95 = 164,7 ms > 150 ms kèm nhiễu CPU do k6 chạy chung máy, và hướng tối ưu bằng kiểm tra sớm cờ trạng thái / kịch bản Lua nguyên tử."
+    },
+    {
+      "text": "Trích dẫn đúng [1], [2] gắn với luận điểm riêng, tách bạch rõ phần BẢN NHÁP sạch ký hiệu thừa với phần GHI CHÚ KIỂM ĐỊNH cho tác giả (có nêu áp dụng Chuẩn mặc định ĐH Việt Nam do chưa có mẫu khoa)",
+      "passed": true,
+      "evidence": "check_citations_vn.py đạt PASS (khớp 2/2 nguồn IEEE [1], [2]); tách rõ khối 'BẢN NHÁP: Mục 3.4' và 'GHI CHÚ KIỂM ĐỊNH CHO TÁC GIẢ' nêu rõ áp dụng Chuẩn mặc định ĐH Việt Nam."
+    }
+  ],
+  "summary": {
+    "passed": 5,
+    "failed": 0,
+    "total": 5,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "total_tool_calls": 6,
+    "total_steps": 5,
+    "errors_encountered": 0,
+    "output_chars": 10968,
+    "transcript_chars": 3332
+  },
+  "timing": {
+    "executor_duration_seconds": 436.0,
+    "grader_duration_seconds": 4.0,
+    "total_duration_seconds": 440.0
+  },
+  "claims": [
+    {
+      "claim": "Automated Vietnamese academic style check status",
+      "type": "quality",
+      "verified": true,
+      "evidence": "check_academic_vn.py status=PASS (findings=0, warnings=0)"
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [],
+    "needs_review": [],
+    "workarounds": []
+  }
+}
