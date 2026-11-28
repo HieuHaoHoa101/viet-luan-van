@@ -1,0 +1,12 @@
+{
+  "eval_id": 2,
+  "eval_name": "eval-2-cntt-phan-tich-thuc-nghiem-khoa-phan-tan",
+  "prompt": "Mình đang làm ĐATN ngành Kỹ thuật phần mềm (chưa có mẫu riêng của khoa), viết giúp mình Mục 3.4 'Đánh giá hiệu năng xử lý đặt vé đồng thời' từ log đo thật vừa chạy tối qua nhé:\n- Máy thử nghiệm: Intel Core i5-12400F, RAM 16 GB, Ubuntu 22.04, PostgreSQL 16 + Redis 7.2 chạy cùng máy với k6.\n- Kịch bản k6 giữ chỗ 1 ghế cuối cùng của chuyến xe (endpoint POST /api/v1/bookings/hold): chạy 50 người dùng ảo (VU) thì 1 yêu cầu thành công 201, 49 yêu cầu trả 409 Conflict, độ trễ trung vị 18,4 ms, p95 = 41,2 ms, 0 phiếu đặt trùng; nâng lên 200 VU thì vẫn 0 phiếu đặt trùng (1 mã 201, 199 mã 409) nhưng p95 tăng lên 164,7 ms và có 6 yêu cầu hết thời gian chờ khóa Redis (503 Service Unavailable sau TTL chờ 150 ms).\n- Mình dùng khóa phân tán SET NX PX theo tài liệu Redis [2] và bài của Kleppmann (2017) [1] trong danh mục TLTK đang có. Đừng viết kiểu văn mẫu AI nhé.",
+  "assertions": [
+    "Văn phong học thuật tiếng Việt sạch sáo ngữ AI (check_academic_vn.py đạt 0 lỗi sáo ngữ trong phần chính văn) và tách riêng phần Ghi chú kiểm định ra khỏi văn bản mục 3.4",
+    "Giữ đúng 100% số đo gốc và chỉ ra điểm cần đối chiếu giữa 200 VU với tổng phản hồi 1 + 199 + 6 = 206 mà không tự ý sửa số liệu log",
+    "Bảng tổng hợp kết quả có thêm cột phân tích tính toán (Chênh lệch / Biến động % hoặc Tỷ lệ %) và dùng dấu phẩy thập phân thống nhất",
+    "Phân tích sâu đủ 4 lớp: cơ chế SET NX PX [2], đánh đổi cắt chờ 150 ms trả 503, cơ chế giải thích p95 = 164,7 ms > 150 ms (gắn đúng độ chắc chắn khi k6 chạy cùng máy và giới hạn khóa Kleppmann [1]), cùng hướng tối ưu kỹ thuật cụ thể",
+    "Nêu rõ quy chuẩn trình bày làm việc đang áp dụng khi chưa có mẫu khoa và các tham số thực nghiệm còn khuyết cần bổ sung (p50 ở 200 VU, giá trị PX, cơ chế ràng buộc tại PostgreSQL)"
+  ]
+}

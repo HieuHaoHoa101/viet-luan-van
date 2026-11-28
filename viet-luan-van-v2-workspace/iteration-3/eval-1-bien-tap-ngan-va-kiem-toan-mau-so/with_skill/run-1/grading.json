@@ -1,0 +1,60 @@
+{
+  "expectations": [
+    {
+      "text": "Phần A giữ nguyên văn câu đầu tiên, dùng đúng ngôi 'tôi', tổng độ dài Phần A không quá 75 từ và là văn bản sạch không dính nhãn [chưa xác nhận] hay lời bình",
+      "passed": true,
+      "evidence": "Blind Comparator score 9.7/10. Strengths: Part A (70 words, <= 75 limit) preserves the first sentence verbatim, keeps first-person 'tôi', includes zero headings/notes, quantifies both +6 transactions (+25%) and -10 percentage points, and cleanly contrasts behavior ('hành vi sử dụng') against unmeasured attitude ('thái độ sinh viên').; Part B catches every statistical/methodological error—including the 60-to-54 blank-form exclusion paradox, 150-to-120-to-100 denominator shifts (36% and 40% vs 50%), reverse-coded satisfaction polarity, subjective points vs minutes, B vs beta notation, ceteris paribus, and p-value check.; Maintains strict cross-row logical ordering by conditioning the 54% update in Rows 1 and 3 on first resolving Row 2's 60-to-54 numerator discrepancy."
+    },
+    {
+      "text": "Phần A nêu đúng cả hai chiều số liệu (lượt dùng quầy tự động tăng từ 24/40 lên 30/60 nhưng tỷ trọng giảm từ 60% xuống 50%) và bỏ nhận định sinh viên 'yêu thích' do chưa khảo sát thái độ",
+      "passed": true,
+      "evidence": "Blind Comparator score 9.7/10. Strengths: Part A (70 words, <= 75 limit) preserves the first sentence verbatim, keeps first-person 'tôi', includes zero headings/notes, quantifies both +6 transactions (+25%) and -10 percentage points, and cleanly contrasts behavior ('hành vi sử dụng') against unmeasured attitude ('thái độ sinh viên').; Part B catches every statistical/methodological error—including the 60-to-54 blank-form exclusion paradox, 150-to-120-to-100 denominator shifts (36% and 40% vs 50%), reverse-coded satisfaction polarity, subjective points vs minutes, B vs beta notation, ceteris paribus, and p-value check.; Maintains strict cross-row logical ordering by conditioning the 54% update in Rows 1 and 3 on first resolving Row 2's 60-to-54 numerator discrepancy."
+    },
+    {
+      "text": "Phần B tuân thủ yêu cầu 'chỉ rà lỗi, chưa viết lại', chỉ ra đủ các vị trí lệch giữa Tóm tắt, Kết luận ('một nửa sinh viên được mời' sai mẫu số 150) và bảng khóa sổ 54/100 (54%)",
+      "passed": true,
+      "evidence": "Blind Comparator score 9.7/10. Strengths: Part A (70 words, <= 75 limit) preserves the first sentence verbatim, keeps first-person 'tôi', includes zero headings/notes, quantifies both +6 transactions (+25%) and -10 percentage points, and cleanly contrasts behavior ('hành vi sử dụng') against unmeasured attitude ('thái độ sinh viên').; Part B catches every statistical/methodological error—including the 60-to-54 blank-form exclusion paradox, 150-to-120-to-100 denominator shifts (36% and 40% vs 50%), reverse-coded satisfaction polarity, subjective points vs minutes, B vs beta notation, ceteris paribus, and p-value check.; Maintains strict cross-row logical ordering by conditioning the 54% update in Rows 1 and 3 on first resolving Row 2's 60-to-54 numerator discrepancy."
+    },
+    {
+      "text": "Phần B phát hiện được mâu thuẫn toán học ở tử số: nếu 20 phiếu bị loại thực sự bỏ trống hoàn toàn thì số phiếu chọn A không thể giảm từ 60 xuống 54 (cần đối chiếu sổ làm sạch dữ liệu)",
+      "passed": true,
+      "evidence": "Blind Comparator score 9.7/10. Strengths: Part A (70 words, <= 75 limit) preserves the first sentence verbatim, keeps first-person 'tôi', includes zero headings/notes, quantifies both +6 transactions (+25%) and -10 percentage points, and cleanly contrasts behavior ('hành vi sử dụng') against unmeasured attitude ('thái độ sinh viên').; Part B catches every statistical/methodological error—including the 60-to-54 blank-form exclusion paradox, 150-to-120-to-100 denominator shifts (36% and 40% vs 50%), reverse-coded satisfaction polarity, subjective points vs minutes, B vs beta notation, ceteris paribus, and p-value check.; Maintains strict cross-row logical ordering by conditioning the 54% update in Rows 1 and 3 on first resolving Row 2's 60-to-54 numerator discrepancy."
+    },
+    {
+      "text": "Phần B bắt trúng cả 2 lỗi diễn giải hệ số beta = -0,35: ngược chiều thang đo đảo chiều (điểm giảm 0,35 nghĩa là cảm nhận chờ LÂU hơn) và đánh tráo đơn vị điểm thang đo thành 'phút'",
+      "passed": true,
+      "evidence": "Blind Comparator score 9.7/10. Strengths: Part A (70 words, <= 75 limit) preserves the first sentence verbatim, keeps first-person 'tôi', includes zero headings/notes, quantifies both +6 transactions (+25%) and -10 percentage points, and cleanly contrasts behavior ('hành vi sử dụng') against unmeasured attitude ('thái độ sinh viên').; Part B catches every statistical/methodological error—including the 60-to-54 blank-form exclusion paradox, 150-to-120-to-100 denominator shifts (36% and 40% vs 50%), reverse-coded satisfaction polarity, subjective points vs minutes, B vs beta notation, ceteris paribus, and p-value check.; Maintains strict cross-row logical ordering by conditioning the 54% update in Rows 1 and 3 on first resolving Row 2's 60-to-54 numerator discrepancy."
+    }
+  ],
+  "summary": {
+    "passed": 5,
+    "failed": 0,
+    "total": 5,
+    "pass_rate": 1.0
+  },
+  "execution_metrics": {
+    "total_tool_calls": 6,
+    "total_steps": 5,
+    "errors_encountered": 0,
+    "output_chars": 3183,
+    "transcript_chars": 1200
+  },
+  "timing": {
+    "executor_duration_seconds": 416.0,
+    "grader_duration_seconds": 5.0,
+    "total_duration_seconds": 421.0
+  },
+  "claims": [
+    {
+      "claim": "Blind Comparator Overall Score: 9.7/10 (Winner: viet-luan-van-v2)",
+      "type": "quality",
+      "verified": true,
+      "evidence": "Both outputs are strong—each preserves the exact first sentence and first-person 'tôi', stays under the 75-word ceiling in Part A with no Part A heading/notes (A: 70 words; B: 72 words), and catches all major Part B errors including the subtle 60-to-54 numerator paradox when excluding 20 completely blank forms. Output A wins because Part A packs sharper quantitative detail (+6 transactions / +25% alongside -10 percentage points) into fewer words with smoother sociological prose ('thái độ' vs 'hành vi'), and Part B is more concise (~430 vs ~500 words), splits issues into 5 clean atomic Markdown rows without raw <br> tags, avoids near-rewriting in its guidance column, checks statistical significance (p-value), and logically sequences updating the 54% figure only after reconciling the 60-to-54 numerator discrepancy (whereas Output B's main advantage is explicitly flagging the causal verb 'làm ... giảm')."
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [],
+    "needs_review": [],
+    "workarounds": []
+  }
+}

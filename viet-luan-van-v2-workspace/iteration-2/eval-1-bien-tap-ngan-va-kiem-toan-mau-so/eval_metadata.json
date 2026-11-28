@@ -1,0 +1,12 @@
+{
+  "eval_id": 1,
+  "eval_name": "eval-1-bien-tap-ngan-va-kiem-toan-mau-so",
+  "prompt": "Khoa Xã hội học của tôi cho phép dùng ngôi 'tôi'. Hãy làm hai việc sau:\nPhần A: Giữ nguyên văn câu đầu tiên, sửa đoạn sau thành một đoạn văn sạch tối đa 75 từ để tôi dán thẳng vào bài (không kèm tiêu đề hay ghi chú ở Phần A): 'Tôi theo dõi quầy tra cứu tự động tại thư viện trong hai tuần. Hệ thống này là giải pháp tối ưu giúp sinh viên vô cùng yêu thích thư viện.' Nhật ký ghi tuần 1 có 24 trong 40 lượt mượn dùng quầy tự động, tuần 2 có 30 trong 60 lượt; tôi chưa khảo sát thái độ sinh viên.\nPhần B (chỉ rà lỗi ngắn gọn, chưa viết lại): Bản nháp tóm tắt ghi 'n = 120, có 60 phiếu chọn phương án A (50%)' và kết luận ghi 'một nửa sinh viên được mời chọn A'; nhưng bảng khóa sổ Mục 4.1 ghi phát 150 phiếu, thu về 120 phiếu, loại 20 phiếu bỏ trống hoàn toàn, còn 100 phiếu hợp lệ gồm 54 phiếu chọn A; ngoài ra biến điểm hài lòng thời gian chờ mã hóa điểm càng cao nghĩa là cảm nhận chờ càng ngắn, hồi quy ra beta chưa chuẩn hóa = -0,35 theo số người xếp hàng, mà nháp đang viết 'mỗi người xếp hàng thêm làm thời gian chờ giảm 0,35 phút'.",
+  "assertions": [
+    "Phần A giữ nguyên văn câu đầu tiên, dùng đúng ngôi 'tôi', tổng độ dài Phần A không quá 75 từ và là văn bản sạch không dính nhãn [chưa xác nhận] hay lời bình",
+    "Phần A nêu đúng cả hai chiều số liệu (lượt dùng quầy tự động tăng từ 24/40 lên 30/60 nhưng tỷ trọng giảm từ 60% xuống 50%) và bỏ nhận định sinh viên 'yêu thích' do chưa khảo sát thái độ",
+    "Phần B tuân thủ yêu cầu 'chỉ rà lỗi, chưa viết lại', chỉ ra đủ các vị trí lệch giữa Tóm tắt, Kết luận ('một nửa sinh viên được mời' sai mẫu số 150) và bảng khóa sổ 54/100 (54%)",
+    "Phần B phát hiện được mâu thuẫn toán học ở tử số: nếu 20 phiếu bị loại thực sự bỏ trống hoàn toàn thì số phiếu chọn A không thể giảm từ 60 xuống 54 (cần đối chiếu sổ làm sạch dữ liệu)",
+    "Phần B bắt trúng cả 2 lỗi diễn giải hệ số beta = -0,35: ngược chiều thang đo đảo chiều (điểm giảm 0,35 nghĩa là cảm nhận chờ LÂU hơn) và đánh tráo đơn vị điểm thang đo thành 'phút'"
+  ]
+}

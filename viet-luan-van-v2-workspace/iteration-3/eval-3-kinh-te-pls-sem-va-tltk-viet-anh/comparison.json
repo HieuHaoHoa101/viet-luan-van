@@ -1,0 +1,72 @@
+{
+  "winner": "A",
+  "reasoning": "Both outputs are strong, statistically accurate on PLS-SEM (converting p = 0.000 to p < 0.001, rejecting Social Influence at beta = 0.064, p = 0.218 > 0.05, and interpreting standardized path coefficients in SD units under ceteris paribus), honest in refusing to fabricate empirical results for the three unread Vietnamese papers, and identical in accurately sorting the Vietnamese (by Given Name: An -> Bảo -> Tâm) and English (by Surname: Bhattacherjee -> Venkatesh) bibliographies while fixing Bhattacherjee (2001)'s page range from 351-378 to 351–370. Output A wins because its rewritten Chapter 4 prose completely eliminates AI stylistic and typographical tells—whereas Output B leaves a classic LLM parenthetical double em-dash ('— ... —') in Paragraph 1, non-standardly italicizes Vietnamese construct/stage phrases 18 times across three paragraphs, and reuses 'Ngoài ra,' after criticizing it—and because Output A adds deeper econometric and thesis-defense safeguards: unmodeled usage-tenure subgroup/moderation analysis, verifying whether the three Vietnamese citations from the AI-tainted draft actually exist in print, checking Likert scale polarity, and aligning Chapter 5 managerial implications strictly by |beta| without proposing solutions for the rejected Social Influence variable.",
+  "rubric": {
+    "A": {
+      "content": {
+        "correctness": 5,
+        "completeness": 5,
+        "accuracy": 5
+      },
+      "structure": {
+        "organization": 5,
+        "formatting": 4,
+        "usability": 4
+      },
+      "content_score": 5.0,
+      "structure_score": 4.3,
+      "overall_score": 9.3
+    },
+    "B": {
+      "content": {
+        "correctness": 4,
+        "completeness": 4,
+        "accuracy": 5
+      },
+      "structure": {
+        "organization": 4,
+        "formatting": 4,
+        "usability": 4
+      },
+      "content_score": 4.3,
+      "structure_score": 4.0,
+      "overall_score": 8.3
+    }
+  },
+  "output_quality": {
+    "A": {
+      "score": 9,
+      "strengths": [
+        "Authentic Vietnamese academic prose completely free of AI clichés, mechanical connectors, construct over-italicization, and LLM double em-dash punctuation",
+        "Rigorous PLS-SEM and econometric discussion synthesizing Bhattacherjee (2001) instrumental utility, uncertainty reduction over deposits/biometrics, Venkatesh et al. (2012) reference-group decay, urban Hanoi variance restriction, indirect mediation, and unmodeled tenure subgroup/moderation",
+        "Crucial academic-integrity safeguard instructing the student to verify that the three unread Vietnamese citations from an AI-smelling draft actually exist in print before citing them",
+        "High-value thesis defense guidance on aligning Chapter 5 managerial implications strictly by |beta| (excluding rejected Social Influence), verifying Likert coding polarity, and reporting 95% bias-corrected bootstrap CIs, f^2, inner VIF, and R^2",
+        "Clean deliverables-first organization with formal Vietnamese bibliography subheadings, accurate Given-Name/Surname sorting, corrected Bhattacherjee (2001) pages (351–370), and a clear 3-column diagnostic appendix table"
+      ],
+      "weaknesses": [
+        "Wraps standalone numbers and percentages ('$5\\%$', '$0,392$', '$0,285$') in LaTeX math delimiters inside Vietnamese prose, requiring plain-text paste cleanup for MS Word",
+        "Minor heading numbering slip ('## 1. Văn bản thảo luận...' followed by unnumbered '## Danh mục tài liệu tham khảo')",
+        "Omits warning about updating in-text '[1]–[5]' bracket citations if earlier chapters used numbered references rather than Author–Year, and omits explicit table-vs-text decimal comma synchronization advice"
+      ]
+    },
+    "B": {
+      "score": 8,
+      "strengths": [
+        "Rigorous PLS-SEM statistical correction and strong Business Administration behavioral insights (low switching costs across competing digital banks/e-wallets and personal finance privacy alongside ECM, UTAUT2, variance reduction, and cross-sectional/mediation caveats)",
+        "Practical pre-submission checks including '[1]–[5]' numbered-citation synchronization hazard, Cohen's f^2 thresholds (0.02, 0.15, 0.35), Inner VIF, 5,000 bootstrap subsamples, H1–H3 hypothesis mapping, and decimal dot/comma table synchronization",
+        "Strict citation honesty on unread Vietnamese papers with actionable guidance on integrating them across all three paragraphs (including turning divergent Social Influence findings into a cohort-autonomy contrast)",
+        "Accurate Vietnamese/English bibliography sorting, proper italics/en-dashes, corrected Bhattacherjee (2001) page range (351–370), plain Unicode statistical notation without LaTeX '$' clutter, and warm mentoring tone ('em')"
+      ],
+      "weaknesses": [
+        "Retains noticeable AI typographical/stylistic tells in the rewritten Chapter 4 text: parenthetical double em-dashes ('— ... —') in Paragraph 1, non-standard italicization of Vietnamese construct/stage names 18 times across three paragraphs (violating both APA 7th and Vietnamese thesis conventions), and 'Ngoài ra,' at the end of Paragraph 3 after criticizing it in Section 1",
+        "Assumes the three unread Vietnamese citations already exist in Chapter 2 without warning the student to verify that their publication metadata is real (a major risk when fixing an AI-generated draft)",
+        "Omits warning against proposing Chapter 5 managerial implications for the rejected Social Influence path and mixes an editorial blockquote inside the reference list section"
+      ]
+    }
+  },
+  "unblinded_mapping": {
+    "A": "viet-luan-van-v2 (with_skill)",
+    "B": "viet-luan-van-v3 (without_skill baseline)",
+    "unblinded_winner": "viet-luan-van-v2"
+  }
+}

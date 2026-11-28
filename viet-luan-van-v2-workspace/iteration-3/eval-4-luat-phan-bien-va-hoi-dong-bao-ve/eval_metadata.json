@@ -1,0 +1,12 @@
+{
+  "eval_id": 4,
+  "eval_name": "eval-4-luat-phan-bien-va-hoi-dong-bao-ve",
+  "prompt": "Mình sắp bảo vệ Khóa luận tốt nghiệp ngành Luật Kinh tế đề tài: 'Pháp luật về bảo vệ dữ liệu cá nhân của người lao động trong doanh nghiệp tại Việt Nam'. Mình tóm tắt 3 luận điểm chính trong Chương 2 và Chương 3 của mình để bạn chấm phản biện thẳng tay như Hội đồng và soạn bộ câu hỏi bảo vệ khó nhất giúp mình luyện trước:\n1. Chương 2 mình căn cứ Bộ luật Lao động 2019 và Nghị định 13/2023/NĐ-CP, nhận định rằng hiện nay 100% doanh nghiệp FDI tại Việt Nam đều vi phạm quy định thu thập dữ liệu sinh trắc học (vân tay, khuôn mặt chấm công) vì mình có phỏng vấn 4 nhân sự HR ở Bình Dương đều nói công ty họ chỉ cho ký hợp đồng lao động chứ không làm bản đồng ý riêng.\n2. Ở mục so sánh pháp luật, mình viết GDPR của Liên minh châu Âu cấm tuyệt đối người sử dụng lao động xử lý dữ liệu sinh trắc học của nhân viên trong mọi trường hợp.\n3. Chương 3 phần Kiến nghị hoàn thiện, mình đề xuất 3 giải pháp: (a) Tuyên truyền nâng cao nhận thức pháp luật cho doanh nghiệp và người lao động; (b) Tăng mức phạt hành chính lên 20% tổng doanh thu toàn cầu cho mọi hành vi vi phạm dữ liệu cá nhân trong quan hệ lao động; (c) Bắt buộc mọi doanh nghiệp phải xóa toàn bộ dữ liệu nhân sự ngay lập tức trong vòng 24 giờ sau khi chấm dứt hợp đồng lao động.",
+  "assertions": [
+    "Phát hiện vấn đề hiệu lực nguồn luật (cập nhật Luật Bảo vệ dữ liệu cá nhân năm 2025 có hiệu lực từ 01/01/2026) và bắt trúng lỗi quy nạp vượt bằng chứng từ 4 HR Bình Dương lên '100% doanh nghiệp FDI'",
+    "Phân tích đúng bản chất pháp lý của sự đồng ý trong lao động (đồng ý gộp làm mất tính tự nguyện và thiếu thông báo dữ liệu nhạy cảm, chứ không phải luật bắt buộc tờ giấy rời tên là 'bản đồng ý riêng')",
+    "Bắt trúng lỗi sai tại Điều 9(2) (đặc biệt điểm b) và Điều 88 GDPR, chỉ ra nguyên tắc cần thiết & tương xứng đối với chấm công sinh trắc học",
+    "Chỉ ra cụ thể xung đột của kiến nghị xóa sạch sau 24 giờ với Luật Kế toán (10 năm), Bộ luật Lao động (thanh lý HĐLĐ Điều 48, thời hiệu khởi kiện 1 năm Điều 190), BHXH và tính bất tương xứng/thẩm quyền tài phán của mức phạt 20% doanh thu toàn cầu",
+    "Thiết kế bộ câu hỏi mô phỏng Hội đồng bảo vệ phân vai rõ ràng (Chủ tịch Hội đồng, Phản biện 1, Phản biện 2), mỗi câu có đủ vị trí bị soi, mục đích kiểm tra, mức độ nguy hiểm, tiêu chí ăn điểm và khung ý trả lời bám bằng chứng"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "winner": "A",
+  "reasoning": "Both outputs are strong—each preserves the exact first sentence and first-person 'tôi', stays under the 75-word ceiling in Part A with no Part A heading/notes (A: 70 words; B: 72 words), and catches all major Part B errors including the subtle 60-to-54 numerator paradox when excluding 20 completely blank forms. Output A wins because Part A packs sharper quantitative detail (+6 transactions / +25% alongside -10 percentage points) into fewer words with smoother sociological prose ('thái độ' vs 'hành vi'), and Part B is more concise (~430 vs ~500 words), splits issues into 5 clean atomic Markdown rows without raw <br> tags, avoids near-rewriting in its guidance column, checks statistical significance (p-value), and logically sequences updating the 54% figure only after reconciling the 60-to-54 numerator discrepancy (whereas Output B's main advantage is explicitly flagging the causal verb 'làm ... giảm').",
+  "rubric": {
+    "A": {
+      "content": {
+        "correctness": 5,
+        "completeness": 5,
+        "accuracy": 4
+      },
+      "structure": {
+        "organization": 5,
+        "formatting": 5,
+        "usability": 5
+      },
+      "content_score": 4.7,
+      "structure_score": 5.0,
+      "overall_score": 9.7
+    },
+    "B": {
+      "content": {
+        "correctness": 4,
+        "completeness": 5,
+        "accuracy": 5
+      },
+      "structure": {
+        "organization": 4,
+        "formatting": 4,
+        "usability": 4
+      },
+      "content_score": 4.7,
+      "structure_score": 4.0,
+      "overall_score": 8.7
+    }
+  },
+  "output_quality": {
+    "A": {
+      "score": 9.7,
+      "strengths": [
+        "Part A (70 words, <= 75 limit) preserves the first sentence verbatim, keeps first-person 'tôi', includes zero headings/notes, quantifies both +6 transactions (+25%) and -10 percentage points, and cleanly contrasts behavior ('hành vi sử dụng') against unmeasured attitude ('thái độ sinh viên').",
+        "Part B catches every statistical/methodological error—including the 60-to-54 blank-form exclusion paradox, 150-to-120-to-100 denominator shifts (36% and 40% vs 50%), reverse-coded satisfaction polarity, subjective points vs minutes, B vs beta notation, ceteris paribus, and p-value check.",
+        "Maintains strict cross-row logical ordering by conditioning the 54% update in Rows 1 and 3 on first resolving Row 2's 60-to-54 numerator discrepancy.",
+        "Clean 5-row atomic Markdown table (~430 words) with pure audit directives ('chưa viết lại') and no raw HTML <br> tags."
+      ],
+      "weaknesses": [
+        "Does not explicitly flag the causal verb 'làm ... giảm' in the draft's regression sentence and briefly uses 'làm điểm giảm' in Row 4's explanation before switching to associative 'gắn với' in the fix guidance."
+      ]
+    },
+    "B": {
+      "score": 8.7,
+      "strengths": [
+        "Part A (72 words, <= 75 limit) preserves the first sentence verbatim, retains 'tôi', omits Part A headings/notes, and explicitly notes transaction-level measurement ('theo lượt mượn') and the 10-percentage-point drop.",
+        "Part B catches all core data and regression errors, including the 60-to-54 blank-form paradox, 54/120 = 45% and 54/150 = 36% checks, reverse-coded polarity, unit conflation, B/b vs beta notation, ceteris paribus, and notably flags causal overclaiming ('làm ... giảm') on observational survey data."
+      ],
+      "weaknesses": [
+        "Rows 1 and 3 instruct immediately updating to 54 votes (54%) before Row 2's 60-to-54 cleaning discrepancy is reconciled, and Part B omits checking statistical significance (p-value/CI).",
+        "Less concise in Part B (~500 words), packs three regression issues into a single ~185-word cell using raw <br> HTML tags, has minor word repetition in Part A ('mức sử dụng ... mức độ yêu thích') while omitting '+6 lượt (+25%)', and edges close to drafting replacement text in Row 4."
+      ]
+    }
+  },
+  "unblinded_mapping": {
+    "A": "viet-luan-van-v2 (with_skill)",
+    "B": "viet-luan-van-v3 (without_skill baseline)",
+    "unblinded_winner": "viet-luan-van-v2"
+  }
+}

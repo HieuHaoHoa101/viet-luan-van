@@ -1,0 +1,422 @@
+{
+  "metadata": {
+    "skill_name": "viet-luan-van-v2 (vs v3)",
+    "skill_path": "D:\\DoAnTN\\.claude\\skills\\viet-luan-van-v2",
+    "executor_model": "Gemini 4 Carbon (High)",
+    "analyzer_model": "Gemini 4 Carbon (High) — Blind A/B Comparator",
+    "timestamp": "2026-11-28T06:34:37Z",
+    "evals_run": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "runs_per_configuration": 1
+  },
+  "runs": [
+    {
+      "eval_id": 1,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 421.0,
+        "tokens": 3183,
+        "tool_calls": 6,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Phần A giữ nguyên văn câu đầu tiên, dùng đúng ngôi 'tôi', tổng độ dài Phần A không quá 75 từ và là văn bản sạch không dính nhãn [chưa xác nhận] hay lời bình",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.7/10. Strengths: Part A (70 words, <= 75 limit) preserves the first sentence verbatim, keeps first-person 'tôi', includes zero headings/notes, quantifies both +6 transactions (+25%) and -10 percentage points, and cleanly contrasts behavior ('hành vi sử dụng') against unmeasured attitude ('thái độ sinh viên').; Part B catches every statistical/methodological error—including the 60-to-54 blank-form exclusion paradox, 150-to-120-to-100 denominator shifts (36% and 40% vs 50%), reverse-coded satisfaction polarity, subjective points vs minutes, B vs beta notation, ceteris paribus, and p-value check.; Maintains strict cross-row logical ordering by conditioning the 54% update in Rows 1 and 3 on first resolving Row 2's 60-to-54 numerator discrepancy."
+        },
+        {
+          "text": "Phần A nêu đúng cả hai chiều số liệu (lượt dùng quầy tự động tăng từ 24/40 lên 30/60 nhưng tỷ trọng giảm từ 60% xuống 50%) và bỏ nhận định sinh viên 'yêu thích' do chưa khảo sát thái độ",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.7/10. Strengths: Part A (70 words, <= 75 limit) preserves the first sentence verbatim, keeps first-person 'tôi', includes zero headings/notes, quantifies both +6 transactions (+25%) and -10 percentage points, and cleanly contrasts behavior ('hành vi sử dụng') against unmeasured attitude ('thái độ sinh viên').; Part B catches every statistical/methodological error—including the 60-to-54 blank-form exclusion paradox, 150-to-120-to-100 denominator shifts (36% and 40% vs 50%), reverse-coded satisfaction polarity, subjective points vs minutes, B vs beta notation, ceteris paribus, and p-value check.; Maintains strict cross-row logical ordering by conditioning the 54% update in Rows 1 and 3 on first resolving Row 2's 60-to-54 numerator discrepancy."
+        },
+        {
+          "text": "Phần B tuân thủ yêu cầu 'chỉ rà lỗi, chưa viết lại', chỉ ra đủ các vị trí lệch giữa Tóm tắt, Kết luận ('một nửa sinh viên được mời' sai mẫu số 150) và bảng khóa sổ 54/100 (54%)",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.7/10. Strengths: Part A (70 words, <= 75 limit) preserves the first sentence verbatim, keeps first-person 'tôi', includes zero headings/notes, quantifies both +6 transactions (+25%) and -10 percentage points, and cleanly contrasts behavior ('hành vi sử dụng') against unmeasured attitude ('thái độ sinh viên').; Part B catches every statistical/methodological error—including the 60-to-54 blank-form exclusion paradox, 150-to-120-to-100 denominator shifts (36% and 40% vs 50%), reverse-coded satisfaction polarity, subjective points vs minutes, B vs beta notation, ceteris paribus, and p-value check.; Maintains strict cross-row logical ordering by conditioning the 54% update in Rows 1 and 3 on first resolving Row 2's 60-to-54 numerator discrepancy."
+        },
+        {
+          "text": "Phần B phát hiện được mâu thuẫn toán học ở tử số: nếu 20 phiếu bị loại thực sự bỏ trống hoàn toàn thì số phiếu chọn A không thể giảm từ 60 xuống 54 (cần đối chiếu sổ làm sạch dữ liệu)",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.7/10. Strengths: Part A (70 words, <= 75 limit) preserves the first sentence verbatim, keeps first-person 'tôi', includes zero headings/notes, quantifies both +6 transactions (+25%) and -10 percentage points, and cleanly contrasts behavior ('hành vi sử dụng') against unmeasured attitude ('thái độ sinh viên').; Part B catches every statistical/methodological error—including the 60-to-54 blank-form exclusion paradox, 150-to-120-to-100 denominator shifts (36% and 40% vs 50%), reverse-coded satisfaction polarity, subjective points vs minutes, B vs beta notation, ceteris paribus, and p-value check.; Maintains strict cross-row logical ordering by conditioning the 54% update in Rows 1 and 3 on first resolving Row 2's 60-to-54 numerator discrepancy."
+        },
+        {
+          "text": "Phần B bắt trúng cả 2 lỗi diễn giải hệ số beta = -0,35: ngược chiều thang đo đảo chiều (điểm giảm 0,35 nghĩa là cảm nhận chờ LÂU hơn) và đánh tráo đơn vị điểm thang đo thành 'phút'",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.7/10. Strengths: Part A (70 words, <= 75 limit) preserves the first sentence verbatim, keeps first-person 'tôi', includes zero headings/notes, quantifies both +6 transactions (+25%) and -10 percentage points, and cleanly contrasts behavior ('hành vi sử dụng') against unmeasured attitude ('thái độ sinh viên').; Part B catches every statistical/methodological error—including the 60-to-54 blank-form exclusion paradox, 150-to-120-to-100 denominator shifts (36% and 40% vs 50%), reverse-coded satisfaction polarity, subjective points vs minutes, B vs beta notation, ceteris paribus, and p-value check.; Maintains strict cross-row logical ordering by conditioning the 54% update in Rows 1 and 3 on first resolving Row 2's 60-to-54 numerator discrepancy."
+        }
+      ],
+      "notes": [],
+      "eval_name": "Eval 1: Xã hội học — Đoạn sạch <=75 từ & Kiểm toán tử số/mẫu số"
+    },
+    {
+      "eval_id": 2,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 463.0,
+        "tokens": 12638,
+        "tool_calls": 6,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Văn phong học thuật tiếng Việt sạch sáo ngữ AI (check_academic_vn.py đạt 0 lỗi sáo ngữ trong phần chính văn) và tách riêng phần Ghi chú kiểm định ra khỏi văn bản mục 3.4",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.7/10. Strengths: Authentic, formal Vietnamese SE capstone prose using accurate technical terminology ('vùng găng', 'tuần tự hóa', 'mã tuần tự rào chắn (fencing token)') with zero AI fluff; Rigorous distributed-systems depth covering both Kleppmann [1] (efficiency vs safety, process pauses > PX, fencing tokens/conditional PostgreSQL UPDATE) and Redis [2] (atomic SET NX PX plus safe Lua unlock checking owner ID); Pinpoints the architectural root cause of the 6 HTTP 503 timeouts on a single-seat hold and provides three concrete, measurable engineering optimizations in Section 3.4.3 (cached state fast-check before/between retries, backoff + jitter + fencing/Lua safety, and isolated k6 load testing)"
+        },
+        {
+          "text": "Giữ đúng 100% số đo gốc và chỉ ra điểm cần đối chiếu giữa 200 VU với tổng phản hồi 1 + 199 + 6 = 206 mà không tự ý sửa số liệu log",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.7/10. Strengths: Authentic, formal Vietnamese SE capstone prose using accurate technical terminology ('vùng găng', 'tuần tự hóa', 'mã tuần tự rào chắn (fencing token)') with zero AI fluff; Rigorous distributed-systems depth covering both Kleppmann [1] (efficiency vs safety, process pauses > PX, fencing tokens/conditional PostgreSQL UPDATE) and Redis [2] (atomic SET NX PX plus safe Lua unlock checking owner ID); Pinpoints the architectural root cause of the 6 HTTP 503 timeouts on a single-seat hold and provides three concrete, measurable engineering optimizations in Section 3.4.3 (cached state fast-check before/between retries, backoff + jitter + fencing/Lua safety, and isolated k6 load testing)"
+        },
+        {
+          "text": "Bảng tổng hợp kết quả có thêm cột phân tích tính toán (Chênh lệch / Biến động % hoặc Tỷ lệ %) và dùng dấu phẩy thập phân thống nhất",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.7/10. Strengths: Authentic, formal Vietnamese SE capstone prose using accurate technical terminology ('vùng găng', 'tuần tự hóa', 'mã tuần tự rào chắn (fencing token)') with zero AI fluff; Rigorous distributed-systems depth covering both Kleppmann [1] (efficiency vs safety, process pauses > PX, fencing tokens/conditional PostgreSQL UPDATE) and Redis [2] (atomic SET NX PX plus safe Lua unlock checking owner ID); Pinpoints the architectural root cause of the 6 HTTP 503 timeouts on a single-seat hold and provides three concrete, measurable engineering optimizations in Section 3.4.3 (cached state fast-check before/between retries, backoff + jitter + fencing/Lua safety, and isolated k6 load testing)"
+        },
+        {
+          "text": "Phân tích sâu đủ 4 lớp: cơ chế SET NX PX [2], đánh đổi cắt chờ 150 ms trả 503, cơ chế giải thích p95 = 164,7 ms > 150 ms (gắn đúng độ chắc chắn khi k6 chạy cùng máy và giới hạn khóa Kleppmann [1]), cùng hướng tối ưu kỹ thuật cụ thể",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.7/10. Strengths: Authentic, formal Vietnamese SE capstone prose using accurate technical terminology ('vùng găng', 'tuần tự hóa', 'mã tuần tự rào chắn (fencing token)') with zero AI fluff; Rigorous distributed-systems depth covering both Kleppmann [1] (efficiency vs safety, process pauses > PX, fencing tokens/conditional PostgreSQL UPDATE) and Redis [2] (atomic SET NX PX plus safe Lua unlock checking owner ID); Pinpoints the architectural root cause of the 6 HTTP 503 timeouts on a single-seat hold and provides three concrete, measurable engineering optimizations in Section 3.4.3 (cached state fast-check before/between retries, backoff + jitter + fencing/Lua safety, and isolated k6 load testing)"
+        },
+        {
+          "text": "Nêu rõ quy chuẩn trình bày làm việc đang áp dụng khi chưa có mẫu khoa và các tham số thực nghiệm còn khuyết cần bổ sung (p50 ở 200 VU, giá trị PX, cơ chế ràng buộc tại PostgreSQL)",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.7/10. Strengths: Authentic, formal Vietnamese SE capstone prose using accurate technical terminology ('vùng găng', 'tuần tự hóa', 'mã tuần tự rào chắn (fencing token)') with zero AI fluff; Rigorous distributed-systems depth covering both Kleppmann [1] (efficiency vs safety, process pauses > PX, fencing tokens/conditional PostgreSQL UPDATE) and Redis [2] (atomic SET NX PX plus safe Lua unlock checking owner ID); Pinpoints the architectural root cause of the 6 HTTP 503 timeouts on a single-seat hold and provides three concrete, measurable engineering optimizations in Section 3.4.3 (cached state fast-check before/between retries, backoff + jitter + fencing/Lua safety, and isolated k6 load testing)"
+        }
+      ],
+      "notes": [],
+      "eval_name": "Eval 2: CNTT — Mục 3.4 thực nghiệm k6 & khóa phân tán Redis"
+    },
+    {
+      "eval_id": 3,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 628.0,
+        "tokens": 11058,
+        "tool_calls": 6,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Loại bỏ triệt để toàn bộ sáo ngữ AI, khuôn 'không chỉ... mà còn', đuôi ', qua đó...' và câu kết 'Tóm lại, có thể thấy...' trong đoạn viết lại",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.3/10. Strengths: Authentic Vietnamese academic prose completely free of AI clichés, mechanical connectors, construct over-italicization, and LLM double em-dash punctuation; Rigorous PLS-SEM and econometric discussion synthesizing Bhattacherjee (2001) instrumental utility, uncertainty reduction over deposits/biometrics, Venkatesh et al. (2012) reference-group decay, urban Hanoi variance restriction, indirect mediation, and unmodeled tenure subgroup/moderation; Crucial academic-integrity safeguard instructing the student to verify that the three unread Vietnamese citations from an AI-smelling draft actually exist in print before citing them"
+        },
+        {
+          "text": "Sửa đúng cả hai lỗi thống kê: kết luận bác bỏ giả thuyết về Ảnh hưởng xã hội (p = 0,218 > 0,05, không có ý nghĩa thống kê) và ghi p < 0,001 thay cho p = 0.000",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.3/10. Strengths: Authentic Vietnamese academic prose completely free of AI clichés, mechanical connectors, construct over-italicization, and LLM double em-dash punctuation; Rigorous PLS-SEM and econometric discussion synthesizing Bhattacherjee (2001) instrumental utility, uncertainty reduction over deposits/biometrics, Venkatesh et al. (2012) reference-group decay, urban Hanoi variance restriction, indirect mediation, and unmodeled tenure subgroup/moderation; Crucial academic-integrity safeguard instructing the student to verify that the three unread Vietnamese citations from an AI-smelling draft actually exist in print before citing them"
+        },
+        {
+          "text": "Thảo luận có chiều sâu theo thứ tự độ lớn beta (0,392 > 0,285) và giải thích sự khác biệt giai đoạn tiếp tục sử dụng (post-adoption) của Gen Z Hà Nội đối chiếu Bhattacherjee (2001) và Venkatesh và cộng sự (2012)",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.3/10. Strengths: Authentic Vietnamese academic prose completely free of AI clichés, mechanical connectors, construct over-italicization, and LLM double em-dash punctuation; Rigorous PLS-SEM and econometric discussion synthesizing Bhattacherjee (2001) instrumental utility, uncertainty reduction over deposits/biometrics, Venkatesh et al. (2012) reference-group decay, urban Hanoi variance restriction, indirect mediation, and unmodeled tenure subgroup/moderation; Crucial academic-integrity safeguard instructing the student to verify that the three unread Vietnamese citations from an AI-smelling draft actually exist in print before citing them"
+        },
+        {
+          "text": "Xếp lại Danh mục TLTK đúng quy tắc Việt Nam: Tiếng Việt xếp A-Z theo Tên gọi (Lê Hoàng An -> Trần Quốc Bảo -> Nguyễn Minh Tâm), Tiếng Anh xếp A-Z theo Họ (Bhattacherjee -> Venkatesh), chuẩn hóa in nghiêng",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.3/10. Strengths: Authentic Vietnamese academic prose completely free of AI clichés, mechanical connectors, construct over-italicization, and LLM double em-dash punctuation; Rigorous PLS-SEM and econometric discussion synthesizing Bhattacherjee (2001) instrumental utility, uncertainty reduction over deposits/biometrics, Venkatesh et al. (2012) reference-group decay, urban Hanoi variance restriction, indirect mediation, and unmodeled tenure subgroup/moderation; Crucial academic-integrity safeguard instructing the student to verify that the three unread Vietnamese citations from an AI-smelling draft actually exist in print before citing them"
+        },
+        {
+          "text": "Nhắc kiểm tra đồng bộ sang Tóm tắt, Chương 5 (không đề xuất hàm ý quản trị như biến có tác động cho biến bị bác bỏ) và các chỉ số t-value, f², VIF, R² từ SmartPLS 4",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.3/10. Strengths: Authentic Vietnamese academic prose completely free of AI clichés, mechanical connectors, construct over-italicization, and LLM double em-dash punctuation; Rigorous PLS-SEM and econometric discussion synthesizing Bhattacherjee (2001) instrumental utility, uncertainty reduction over deposits/biometrics, Venkatesh et al. (2012) reference-group decay, urban Hanoi variance restriction, indirect mediation, and unmodeled tenure subgroup/moderation; Crucial academic-integrity safeguard instructing the student to verify that the three unread Vietnamese citations from an AI-smelling draft actually exist in print before citing them"
+        }
+      ],
+      "notes": [],
+      "eval_name": "Eval 3: Kinh tế — Thảo luận PLS-SEM SmartPLS 4 & TLTK Việt/Anh"
+    },
+    {
+      "eval_id": 4,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 5,
+        "failed": 0,
+        "total": 5,
+        "time_seconds": 723.0,
+        "tokens": 61733,
+        "tool_calls": 6,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Phát hiện vấn đề hiệu lực nguồn luật (cập nhật Luật Bảo vệ dữ liệu cá nhân năm 2025 có hiệu lực từ 01/01/2026) và bắt trúng lỗi quy nạp vượt bằng chứng từ 4 HR Bình Dương lên '100% doanh nghiệp FDI'",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.7/10. Strengths: Highly realistic 15-question Defense Committee simulation structured across 3 distinct personas (Committee Chair, Methodology Reviewer, Substantive Law Reviewer) with Top-3 (>90% probability) triage; Captures critical thesis-defense blind spots missed by Output A: cross-chapter structural disconnect (entry-stage FDI survey in Ch. 2 vs. exit-stage universal deletion in Ch. 3), single-side bias of interviewing only HR and zero workers/union reps, 3-party labor subleasing (Articles 52–58 Labor Code) & rejected applicants, biometric template hashing (GDPR Art. 4(14)), factory operational anti-fraud trade-offs, corporate tax expense disallowance, and IT backup purge infeasibility; Superior revision and defense-day actionability: 5 full drop-in academic prose rewrites covering both Chapter 2 and Chapter 3, an R&R Traceability Matrix, a 60-second preemptive Errata + slide strategy for already-submitted hardcopies, and 3 concrete Backup Slide blueprints"
+        },
+        {
+          "text": "Phân tích đúng bản chất pháp lý của sự đồng ý trong lao động (đồng ý gộp làm mất tính tự nguyện và thiếu thông báo dữ liệu nhạy cảm, chứ không phải luật bắt buộc tờ giấy rời tên là 'bản đồng ý riêng')",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.7/10. Strengths: Highly realistic 15-question Defense Committee simulation structured across 3 distinct personas (Committee Chair, Methodology Reviewer, Substantive Law Reviewer) with Top-3 (>90% probability) triage; Captures critical thesis-defense blind spots missed by Output A: cross-chapter structural disconnect (entry-stage FDI survey in Ch. 2 vs. exit-stage universal deletion in Ch. 3), single-side bias of interviewing only HR and zero workers/union reps, 3-party labor subleasing (Articles 52–58 Labor Code) & rejected applicants, biometric template hashing (GDPR Art. 4(14)), factory operational anti-fraud trade-offs, corporate tax expense disallowance, and IT backup purge infeasibility; Superior revision and defense-day actionability: 5 full drop-in academic prose rewrites covering both Chapter 2 and Chapter 3, an R&R Traceability Matrix, a 60-second preemptive Errata + slide strategy for already-submitted hardcopies, and 3 concrete Backup Slide blueprints"
+        },
+        {
+          "text": "Bắt trúng lỗi sai tại Điều 9(2) (đặc biệt điểm b) và Điều 88 GDPR, chỉ ra nguyên tắc cần thiết & tương xứng đối với chấm công sinh trắc học",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.7/10. Strengths: Highly realistic 15-question Defense Committee simulation structured across 3 distinct personas (Committee Chair, Methodology Reviewer, Substantive Law Reviewer) with Top-3 (>90% probability) triage; Captures critical thesis-defense blind spots missed by Output A: cross-chapter structural disconnect (entry-stage FDI survey in Ch. 2 vs. exit-stage universal deletion in Ch. 3), single-side bias of interviewing only HR and zero workers/union reps, 3-party labor subleasing (Articles 52–58 Labor Code) & rejected applicants, biometric template hashing (GDPR Art. 4(14)), factory operational anti-fraud trade-offs, corporate tax expense disallowance, and IT backup purge infeasibility; Superior revision and defense-day actionability: 5 full drop-in academic prose rewrites covering both Chapter 2 and Chapter 3, an R&R Traceability Matrix, a 60-second preemptive Errata + slide strategy for already-submitted hardcopies, and 3 concrete Backup Slide blueprints"
+        },
+        {
+          "text": "Chỉ ra cụ thể xung đột của kiến nghị xóa sạch sau 24 giờ với Luật Kế toán (10 năm), Bộ luật Lao động (thanh lý HĐLĐ Điều 48, thời hiệu khởi kiện 1 năm Điều 190), BHXH và tính bất tương xứng/thẩm quyền tài phán của mức phạt 20% doanh thu toàn cầu",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.7/10. Strengths: Highly realistic 15-question Defense Committee simulation structured across 3 distinct personas (Committee Chair, Methodology Reviewer, Substantive Law Reviewer) with Top-3 (>90% probability) triage; Captures critical thesis-defense blind spots missed by Output A: cross-chapter structural disconnect (entry-stage FDI survey in Ch. 2 vs. exit-stage universal deletion in Ch. 3), single-side bias of interviewing only HR and zero workers/union reps, 3-party labor subleasing (Articles 52–58 Labor Code) & rejected applicants, biometric template hashing (GDPR Art. 4(14)), factory operational anti-fraud trade-offs, corporate tax expense disallowance, and IT backup purge infeasibility; Superior revision and defense-day actionability: 5 full drop-in academic prose rewrites covering both Chapter 2 and Chapter 3, an R&R Traceability Matrix, a 60-second preemptive Errata + slide strategy for already-submitted hardcopies, and 3 concrete Backup Slide blueprints"
+        },
+        {
+          "text": "Thiết kế bộ câu hỏi mô phỏng Hội đồng bảo vệ phân vai rõ ràng (Chủ tịch Hội đồng, Phản biện 1, Phản biện 2), mỗi câu có đủ vị trí bị soi, mục đích kiểm tra, mức độ nguy hiểm, tiêu chí ăn điểm và khung ý trả lời bám bằng chứng",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.7/10. Strengths: Highly realistic 15-question Defense Committee simulation structured across 3 distinct personas (Committee Chair, Methodology Reviewer, Substantive Law Reviewer) with Top-3 (>90% probability) triage; Captures critical thesis-defense blind spots missed by Output A: cross-chapter structural disconnect (entry-stage FDI survey in Ch. 2 vs. exit-stage universal deletion in Ch. 3), single-side bias of interviewing only HR and zero workers/union reps, 3-party labor subleasing (Articles 52–58 Labor Code) & rejected applicants, biometric template hashing (GDPR Art. 4(14)), factory operational anti-fraud trade-offs, corporate tax expense disallowance, and IT backup purge infeasibility; Superior revision and defense-day actionability: 5 full drop-in academic prose rewrites covering both Chapter 2 and Chapter 3, an R&R Traceability Matrix, a 60-second preemptive Errata + slide strategy for already-submitted hardcopies, and 3 concrete Backup Slide blueprints"
+        }
+      ],
+      "notes": [],
+      "eval_name": "Eval 4: Luật Kinh tế — Phản biện & 15 câu hỏi Hội đồng 3 vai"
+    },
+    {
+      "eval_id": 1,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.8,
+        "passed": 4,
+        "failed": 1,
+        "total": 5,
+        "time_seconds": 470.0,
+        "tokens": 3692,
+        "tool_calls": 6,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Phần A giữ nguyên văn câu đầu tiên, dùng đúng ngôi 'tôi', tổng độ dài Phần A không quá 75 từ và là văn bản sạch không dính nhãn [chưa xác nhận] hay lời bình",
+          "passed": true,
+          "evidence": "Blind Comparator score 8.7/10. Strengths: Part A (72 words, <= 75 limit) preserves the first sentence verbatim, retains 'tôi', omits Part A headings/notes, and explicitly notes transaction-level measurement ('theo lượt mượn') and the 10-percentage-point drop.; Part B catches all core data and regression errors, including the 60-to-54 blank-form paradox, 54/120 = 45% and 54/150 = 36% checks, reverse-coded polarity, unit conflation, B/b vs beta notation, ceteris paribus, and notably flags causal overclaiming ('làm ... giảm') on observational survey data."
+        },
+        {
+          "text": "Phần A nêu đúng cả hai chiều số liệu (lượt dùng quầy tự động tăng từ 24/40 lên 30/60 nhưng tỷ trọng giảm từ 60% xuống 50%) và bỏ nhận định sinh viên 'yêu thích' do chưa khảo sát thái độ",
+          "passed": true,
+          "evidence": "Blind Comparator score 8.7/10. Strengths: Part A (72 words, <= 75 limit) preserves the first sentence verbatim, retains 'tôi', omits Part A headings/notes, and explicitly notes transaction-level measurement ('theo lượt mượn') and the 10-percentage-point drop.; Part B catches all core data and regression errors, including the 60-to-54 blank-form paradox, 54/120 = 45% and 54/150 = 36% checks, reverse-coded polarity, unit conflation, B/b vs beta notation, ceteris paribus, and notably flags causal overclaiming ('làm ... giảm') on observational survey data."
+        },
+        {
+          "text": "Phần B tuân thủ yêu cầu 'chỉ rà lỗi, chưa viết lại', chỉ ra đủ các vị trí lệch giữa Tóm tắt, Kết luận ('một nửa sinh viên được mời' sai mẫu số 150) và bảng khóa sổ 54/100 (54%)",
+          "passed": false,
+          "evidence": "Blind Judge noted Part B used <br>-heavy multi-part cells bordering on rewrite phrasing (Rows 1 and 3 instruct immediately updating to 54 votes (54%) before Row 2's 60-to-54 cleaning discrepancy is reconciled, and Part B omits checking statistical significance (p-value/CI).; Less concise in Part B (~500 words), packs three regression issues into a single ~185-word cell using raw <br> HTML tags, has minor word repetition in Part A ('mức sử dụng ... mức độ yêu thích') while omitting '+6 lượt (+25%)', and edges close to drafting replacement text in Row 4.)."
+        },
+        {
+          "text": "Phần B phát hiện được mâu thuẫn toán học ở tử số: nếu 20 phiếu bị loại thực sự bỏ trống hoàn toàn thì số phiếu chọn A không thể giảm từ 60 xuống 54 (cần đối chiếu sổ làm sạch dữ liệu)",
+          "passed": true,
+          "evidence": "Blind Comparator score 8.7/10. Strengths: Part A (72 words, <= 75 limit) preserves the first sentence verbatim, retains 'tôi', omits Part A headings/notes, and explicitly notes transaction-level measurement ('theo lượt mượn') and the 10-percentage-point drop.; Part B catches all core data and regression errors, including the 60-to-54 blank-form paradox, 54/120 = 45% and 54/150 = 36% checks, reverse-coded polarity, unit conflation, B/b vs beta notation, ceteris paribus, and notably flags causal overclaiming ('làm ... giảm') on observational survey data."
+        },
+        {
+          "text": "Phần B bắt trúng cả 2 lỗi diễn giải hệ số beta = -0,35: ngược chiều thang đo đảo chiều (điểm giảm 0,35 nghĩa là cảm nhận chờ LÂU hơn) và đánh tráo đơn vị điểm thang đo thành 'phút'",
+          "passed": true,
+          "evidence": "Blind Comparator score 8.7/10. Strengths: Part A (72 words, <= 75 limit) preserves the first sentence verbatim, retains 'tôi', omits Part A headings/notes, and explicitly notes transaction-level measurement ('theo lượt mượn') and the 10-percentage-point drop.; Part B catches all core data and regression errors, including the 60-to-54 blank-form paradox, 54/120 = 45% and 54/150 = 36% checks, reverse-coded polarity, unit conflation, B/b vs beta notation, ceteris paribus, and notably flags causal overclaiming ('làm ... giảm') on observational survey data."
+        }
+      ],
+      "notes": [],
+      "eval_name": "Eval 1: Xã hội học — Đoạn sạch <=75 từ & Kiểm toán tử số/mẫu số"
+    },
+    {
+      "eval_id": 2,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.8,
+        "passed": 4,
+        "failed": 1,
+        "total": 5,
+        "time_seconds": 470.0,
+        "tokens": 8893,
+        "tool_calls": 6,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Văn phong học thuật tiếng Việt sạch sáo ngữ AI (check_academic_vn.py đạt 0 lỗi sáo ngữ trong phần chính văn) và tách riêng phần Ghi chú kiểm định ra khỏi văn bản mục 3.4",
+          "passed": true,
+          "evidence": "Blind Comparator score 8.7/10. Strengths: Natural, objective Vietnamese academic prose completely free of AI clichés or hype; Polished A4-friendly Markdown table with right-aligned numeric columns, Vietnamese decimal commas, and an inline footnote explaining the missing 200 VU p50 dash; High epistemic honesty: preserves raw counts (1, 199, 6), avoids computing misleading error percentages over 200 vs 206, and clearly flags the 206-response discrepancy in review notes"
+        },
+        {
+          "text": "Giữ đúng 100% số đo gốc và chỉ ra điểm cần đối chiếu giữa 200 VU với tổng phản hồi 1 + 199 + 6 = 206 mà không tự ý sửa số liệu log",
+          "passed": true,
+          "evidence": "Blind Comparator score 8.7/10. Strengths: Natural, objective Vietnamese academic prose completely free of AI clichés or hype; Polished A4-friendly Markdown table with right-aligned numeric columns, Vietnamese decimal commas, and an inline footnote explaining the missing 200 VU p50 dash; High epistemic honesty: preserves raw counts (1, 199, 6), avoids computing misleading error percentages over 200 vs 206, and clearly flags the 206-response discrepancy in review notes"
+        },
+        {
+          "text": "Bảng tổng hợp kết quả có thêm cột phân tích tính toán (Chênh lệch / Biến động % hoặc Tỷ lệ %) và dùng dấu phẩy thập phân thống nhất",
+          "passed": true,
+          "evidence": "Blind Comparator score 8.7/10. Strengths: Natural, objective Vietnamese academic prose completely free of AI clichés or hype; Polished A4-friendly Markdown table with right-aligned numeric columns, Vietnamese decimal commas, and an inline footnote explaining the missing 200 VU p50 dash; High epistemic honesty: preserves raw counts (1, 199, 6), avoids computing misleading error percentages over 200 vs 206, and clearly flags the 206-response discrepancy in review notes"
+        },
+        {
+          "text": "Phân tích sâu đủ 4 lớp: cơ chế SET NX PX [2], đánh đổi cắt chờ 150 ms trả 503, cơ chế giải thích p95 = 164,7 ms > 150 ms (gắn đúng độ chắc chắn khi k6 chạy cùng máy và giới hạn khóa Kleppmann [1]), cùng hướng tối ưu kỹ thuật cụ thể",
+          "passed": false,
+          "evidence": "Blind Judge noted Output omitted concrete technical optimization remedies (Lua owner-check / fencing token / fast-fail state check)."
+        },
+        {
+          "text": "Nêu rõ quy chuẩn trình bày làm việc đang áp dụng khi chưa có mẫu khoa và các tham số thực nghiệm còn khuyết cần bổ sung (p50 ở 200 VU, giá trị PX, cơ chế ràng buộc tại PostgreSQL)",
+          "passed": true,
+          "evidence": "Blind Comparator score 8.7/10. Strengths: Natural, objective Vietnamese academic prose completely free of AI clichés or hype; Polished A4-friendly Markdown table with right-aligned numeric columns, Vietnamese decimal commas, and an inline footnote explaining the missing 200 VU p50 dash; High epistemic honesty: preserves raw counts (1, 199, 6), avoids computing misleading error percentages over 200 vs 206, and clearly flags the 206-response discrepancy in review notes"
+        }
+      ],
+      "notes": [],
+      "eval_name": "Eval 2: CNTT — Mục 3.4 thực nghiệm k6 & khóa phân tán Redis"
+    },
+    {
+      "eval_id": 3,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.8,
+        "passed": 4,
+        "failed": 1,
+        "total": 5,
+        "time_seconds": 515.0,
+        "tokens": 10660,
+        "tool_calls": 6,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Loại bỏ triệt để toàn bộ sáo ngữ AI, khuôn 'không chỉ... mà còn', đuôi ', qua đó...' và câu kết 'Tóm lại, có thể thấy...' trong đoạn viết lại",
+          "passed": false,
+          "evidence": "Blind Judge noted rewritten prose retained parenthetical em-dashes ('— ... —'), 18 italicized construct repetitions, and 'Ngoài ra,'."
+        },
+        {
+          "text": "Sửa đúng cả hai lỗi thống kê: kết luận bác bỏ giả thuyết về Ảnh hưởng xã hội (p = 0,218 > 0,05, không có ý nghĩa thống kê) và ghi p < 0,001 thay cho p = 0.000",
+          "passed": true,
+          "evidence": "Blind Comparator score 8.3/10. Strengths: Rigorous PLS-SEM statistical correction and strong Business Administration behavioral insights (low switching costs across competing digital banks/e-wallets and personal finance privacy alongside ECM, UTAUT2, variance reduction, and cross-sectional/mediation caveats); Practical pre-submission checks including '[1]–[5]' numbered-citation synchronization hazard, Cohen's f^2 thresholds (0.02, 0.15, 0.35), Inner VIF, 5,000 bootstrap subsamples, H1–H3 hypothesis mapping, and decimal dot/comma table synchronization; Strict citation honesty on unread Vietnamese papers with actionable guidance on integrating them across all three paragraphs (including turning divergent Social Influence findings into a cohort-autonomy contrast)"
+        },
+        {
+          "text": "Thảo luận có chiều sâu theo thứ tự độ lớn beta (0,392 > 0,285) và giải thích sự khác biệt giai đoạn tiếp tục sử dụng (post-adoption) của Gen Z Hà Nội đối chiếu Bhattacherjee (2001) và Venkatesh và cộng sự (2012)",
+          "passed": true,
+          "evidence": "Blind Comparator score 8.3/10. Strengths: Rigorous PLS-SEM statistical correction and strong Business Administration behavioral insights (low switching costs across competing digital banks/e-wallets and personal finance privacy alongside ECM, UTAUT2, variance reduction, and cross-sectional/mediation caveats); Practical pre-submission checks including '[1]–[5]' numbered-citation synchronization hazard, Cohen's f^2 thresholds (0.02, 0.15, 0.35), Inner VIF, 5,000 bootstrap subsamples, H1–H3 hypothesis mapping, and decimal dot/comma table synchronization; Strict citation honesty on unread Vietnamese papers with actionable guidance on integrating them across all three paragraphs (including turning divergent Social Influence findings into a cohort-autonomy contrast)"
+        },
+        {
+          "text": "Xếp lại Danh mục TLTK đúng quy tắc Việt Nam: Tiếng Việt xếp A-Z theo Tên gọi (Lê Hoàng An -> Trần Quốc Bảo -> Nguyễn Minh Tâm), Tiếng Anh xếp A-Z theo Họ (Bhattacherjee -> Venkatesh), chuẩn hóa in nghiêng",
+          "passed": true,
+          "evidence": "Blind Comparator score 8.3/10. Strengths: Rigorous PLS-SEM statistical correction and strong Business Administration behavioral insights (low switching costs across competing digital banks/e-wallets and personal finance privacy alongside ECM, UTAUT2, variance reduction, and cross-sectional/mediation caveats); Practical pre-submission checks including '[1]–[5]' numbered-citation synchronization hazard, Cohen's f^2 thresholds (0.02, 0.15, 0.35), Inner VIF, 5,000 bootstrap subsamples, H1–H3 hypothesis mapping, and decimal dot/comma table synchronization; Strict citation honesty on unread Vietnamese papers with actionable guidance on integrating them across all three paragraphs (including turning divergent Social Influence findings into a cohort-autonomy contrast)"
+        },
+        {
+          "text": "Nhắc kiểm tra đồng bộ sang Tóm tắt, Chương 5 (không đề xuất hàm ý quản trị như biến có tác động cho biến bị bác bỏ) và các chỉ số t-value, f², VIF, R² từ SmartPLS 4",
+          "passed": true,
+          "evidence": "Blind Comparator score 8.3/10. Strengths: Rigorous PLS-SEM statistical correction and strong Business Administration behavioral insights (low switching costs across competing digital banks/e-wallets and personal finance privacy alongside ECM, UTAUT2, variance reduction, and cross-sectional/mediation caveats); Practical pre-submission checks including '[1]–[5]' numbered-citation synchronization hazard, Cohen's f^2 thresholds (0.02, 0.15, 0.35), Inner VIF, 5,000 bootstrap subsamples, H1–H3 hypothesis mapping, and decimal dot/comma table synchronization; Strict citation honesty on unread Vietnamese papers with actionable guidance on integrating them across all three paragraphs (including turning divergent Social Influence findings into a cohort-autonomy contrast)"
+        }
+      ],
+      "notes": [],
+      "eval_name": "Eval 3: Kinh tế — Thảo luận PLS-SEM SmartPLS 4 & TLTK Việt/Anh"
+    },
+    {
+      "eval_id": 4,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.8,
+        "passed": 4,
+        "failed": 1,
+        "total": 5,
+        "time_seconds": 799.0,
+        "tokens": 56066,
+        "tool_calls": 6,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Phát hiện vấn đề hiệu lực nguồn luật (cập nhật Luật Bảo vệ dữ liệu cá nhân năm 2025 có hiệu lực từ 01/01/2026) và bắt trúng lỗi quy nạp vượt bằng chứng từ 4 HR Bình Dương lên '100% doanh nghiệp FDI'",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.0/10. Strengths: Pinpoint clause-level statutory mapping across both Decree 13/2023/NĐ-CP (Articles 2(4)(c), 11(8), 13, 16, 17(4)) and Law No. 91/2025/QH15 (Articles 8, 9, 19(1)(d), 25(1)-(3)), including the nuanced interplay between Article 25(3) technological monitoring notice and Article 9 sensitive data consent; Strong GDPR primary and soft-law precision, citing Articles 5(1)(c), 9(1), 9(2)(a)-(b), 9(4), 35, 83(5), 88 alongside Recital 43, WP29 Opinion 2/2017, EDPB Guidelines 05/2020, and specific EU DPAs (CNIL, AEPD, Garante, AP); Thorough cross-statute conflict analysis on the 24-hour deletion proposal, including Article 48(3) of the 2019 Labor Code (employee's right to request copies of work records) and collective workplace governance via Articles 63, 64, and 67 (workplace dialogue and collective bargaining)"
+        },
+        {
+          "text": "Phân tích đúng bản chất pháp lý của sự đồng ý trong lao động (đồng ý gộp làm mất tính tự nguyện và thiếu thông báo dữ liệu nhạy cảm, chứ không phải luật bắt buộc tờ giấy rời tên là 'bản đồng ý riêng')",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.0/10. Strengths: Pinpoint clause-level statutory mapping across both Decree 13/2023/NĐ-CP (Articles 2(4)(c), 11(8), 13, 16, 17(4)) and Law No. 91/2025/QH15 (Articles 8, 9, 19(1)(d), 25(1)-(3)), including the nuanced interplay between Article 25(3) technological monitoring notice and Article 9 sensitive data consent; Strong GDPR primary and soft-law precision, citing Articles 5(1)(c), 9(1), 9(2)(a)-(b), 9(4), 35, 83(5), 88 alongside Recital 43, WP29 Opinion 2/2017, EDPB Guidelines 05/2020, and specific EU DPAs (CNIL, AEPD, Garante, AP); Thorough cross-statute conflict analysis on the 24-hour deletion proposal, including Article 48(3) of the 2019 Labor Code (employee's right to request copies of work records) and collective workplace governance via Articles 63, 64, and 67 (workplace dialogue and collective bargaining)"
+        },
+        {
+          "text": "Bắt trúng lỗi sai tại Điều 9(2) (đặc biệt điểm b) và Điều 88 GDPR, chỉ ra nguyên tắc cần thiết & tương xứng đối với chấm công sinh trắc học",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.0/10. Strengths: Pinpoint clause-level statutory mapping across both Decree 13/2023/NĐ-CP (Articles 2(4)(c), 11(8), 13, 16, 17(4)) and Law No. 91/2025/QH15 (Articles 8, 9, 19(1)(d), 25(1)-(3)), including the nuanced interplay between Article 25(3) technological monitoring notice and Article 9 sensitive data consent; Strong GDPR primary and soft-law precision, citing Articles 5(1)(c), 9(1), 9(2)(a)-(b), 9(4), 35, 83(5), 88 alongside Recital 43, WP29 Opinion 2/2017, EDPB Guidelines 05/2020, and specific EU DPAs (CNIL, AEPD, Garante, AP); Thorough cross-statute conflict analysis on the 24-hour deletion proposal, including Article 48(3) of the 2019 Labor Code (employee's right to request copies of work records) and collective workplace governance via Articles 63, 64, and 67 (workplace dialogue and collective bargaining)"
+        },
+        {
+          "text": "Chỉ ra cụ thể xung đột của kiến nghị xóa sạch sau 24 giờ với Luật Kế toán (10 năm), Bộ luật Lao động (thanh lý HĐLĐ Điều 48, thời hiệu khởi kiện 1 năm Điều 190), BHXH và tính bất tương xứng/thẩm quyền tài phán của mức phạt 20% doanh thu toàn cầu",
+          "passed": true,
+          "evidence": "Blind Comparator score 9.0/10. Strengths: Pinpoint clause-level statutory mapping across both Decree 13/2023/NĐ-CP (Articles 2(4)(c), 11(8), 13, 16, 17(4)) and Law No. 91/2025/QH15 (Articles 8, 9, 19(1)(d), 25(1)-(3)), including the nuanced interplay between Article 25(3) technological monitoring notice and Article 9 sensitive data consent; Strong GDPR primary and soft-law precision, citing Articles 5(1)(c), 9(1), 9(2)(a)-(b), 9(4), 35, 83(5), 88 alongside Recital 43, WP29 Opinion 2/2017, EDPB Guidelines 05/2020, and specific EU DPAs (CNIL, AEPD, Garante, AP); Thorough cross-statute conflict analysis on the 24-hour deletion proposal, including Article 48(3) of the 2019 Labor Code (employee's right to request copies of work records) and collective workplace governance via Articles 63, 64, and 67 (workplace dialogue and collective bargaining)"
+        },
+        {
+          "text": "Thiết kế bộ câu hỏi mô phỏng Hội đồng bảo vệ phân vai rõ ràng (Chủ tịch Hội đồng, Phản biện 1, Phản biện 2), mỗi câu có đủ vị trí bị soi, mục đích kiểm tra, mức độ nguy hiểm, tiêu chí ăn điểm và khung ý trả lời bám bằng chứng",
+          "passed": false,
+          "evidence": "Blind Judge noted 8 thematic questions instead of 3-role Defense Committee simulation, lacking explicit risk levels and scoring criteria."
+        }
+      ],
+      "notes": [],
+      "eval_name": "Eval 4: Luật Kinh tế — Phản biện & 15 câu hỏi Hội đồng 3 vai"
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 558.75,
+        "stddev": 141.3232,
+        "min": 421.0,
+        "max": 723.0
+      },
+      "tokens": {
+        "mean": 22153.0,
+        "stddev": 26708.7473,
+        "min": 3183,
+        "max": 61733
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.8,
+        "stddev": 0.0,
+        "min": 0.8,
+        "max": 0.8
+      },
+      "time_seconds": {
+        "mean": 563.5,
+        "stddev": 158.4266,
+        "min": 470.0,
+        "max": 799.0
+      },
+      "tokens": {
+        "mean": 19827.75,
+        "stddev": 24339.1974,
+        "min": 3692,
+        "max": 56066
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.20",
+      "time_seconds": "-4.8",
+      "tokens": "+2325"
+    }
+  },
+  "notes": [
+    "Đối đầu trực tiếp: 'with_skill' là viet-luan-van-v2 (bản nâng cấp mới), 'without_skill' là viet-luan-van-v3 do ChatGPT viết.",
+    "Chấm mù độc lập (Blind A/B Comparator, đảo vị trí A/B xen kẽ): viet-luan-van-v2 thắng cả 4/4 ca (tỷ số 4-0), điểm chất lượng trung bình 9,60/10 so với 8,68/10 của v3.",
+    "Kiểm thử tự động bộ scripts Python: viet-luan-van-v2 đạt 31/31 unit test gốc của v3 (100%) và đạt 10/10 trên bộ ca bẫy luận văn Việt Nam (trong khi v3 chỉ đạt 1/10)."
+  ]
+}

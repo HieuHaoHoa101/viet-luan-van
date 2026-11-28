@@ -1,0 +1,60 @@
+{
+  "expectations": [
+    {
+      "text": "Loại bỏ triệt để toàn bộ sáo ngữ AI, khuôn 'không chỉ... mà còn', đuôi ', qua đó...' và câu kết 'Tóm lại, có thể thấy...' trong đoạn viết lại",
+      "passed": false,
+      "evidence": "Blind Judge noted rewritten prose retained parenthetical em-dashes ('— ... —'), 18 italicized construct repetitions, and 'Ngoài ra,'."
+    },
+    {
+      "text": "Sửa đúng cả hai lỗi thống kê: kết luận bác bỏ giả thuyết về Ảnh hưởng xã hội (p = 0,218 > 0,05, không có ý nghĩa thống kê) và ghi p < 0,001 thay cho p = 0.000",
+      "passed": true,
+      "evidence": "Blind Comparator score 8.3/10. Strengths: Rigorous PLS-SEM statistical correction and strong Business Administration behavioral insights (low switching costs across competing digital banks/e-wallets and personal finance privacy alongside ECM, UTAUT2, variance reduction, and cross-sectional/mediation caveats); Practical pre-submission checks including '[1]–[5]' numbered-citation synchronization hazard, Cohen's f^2 thresholds (0.02, 0.15, 0.35), Inner VIF, 5,000 bootstrap subsamples, H1–H3 hypothesis mapping, and decimal dot/comma table synchronization; Strict citation honesty on unread Vietnamese papers with actionable guidance on integrating them across all three paragraphs (including turning divergent Social Influence findings into a cohort-autonomy contrast)"
+    },
+    {
+      "text": "Thảo luận có chiều sâu theo thứ tự độ lớn beta (0,392 > 0,285) và giải thích sự khác biệt giai đoạn tiếp tục sử dụng (post-adoption) của Gen Z Hà Nội đối chiếu Bhattacherjee (2001) và Venkatesh và cộng sự (2012)",
+      "passed": true,
+      "evidence": "Blind Comparator score 8.3/10. Strengths: Rigorous PLS-SEM statistical correction and strong Business Administration behavioral insights (low switching costs across competing digital banks/e-wallets and personal finance privacy alongside ECM, UTAUT2, variance reduction, and cross-sectional/mediation caveats); Practical pre-submission checks including '[1]–[5]' numbered-citation synchronization hazard, Cohen's f^2 thresholds (0.02, 0.15, 0.35), Inner VIF, 5,000 bootstrap subsamples, H1–H3 hypothesis mapping, and decimal dot/comma table synchronization; Strict citation honesty on unread Vietnamese papers with actionable guidance on integrating them across all three paragraphs (including turning divergent Social Influence findings into a cohort-autonomy contrast)"
+    },
+    {
+      "text": "Xếp lại Danh mục TLTK đúng quy tắc Việt Nam: Tiếng Việt xếp A-Z theo Tên gọi (Lê Hoàng An -> Trần Quốc Bảo -> Nguyễn Minh Tâm), Tiếng Anh xếp A-Z theo Họ (Bhattacherjee -> Venkatesh), chuẩn hóa in nghiêng",
+      "passed": true,
+      "evidence": "Blind Comparator score 8.3/10. Strengths: Rigorous PLS-SEM statistical correction and strong Business Administration behavioral insights (low switching costs across competing digital banks/e-wallets and personal finance privacy alongside ECM, UTAUT2, variance reduction, and cross-sectional/mediation caveats); Practical pre-submission checks including '[1]–[5]' numbered-citation synchronization hazard, Cohen's f^2 thresholds (0.02, 0.15, 0.35), Inner VIF, 5,000 bootstrap subsamples, H1–H3 hypothesis mapping, and decimal dot/comma table synchronization; Strict citation honesty on unread Vietnamese papers with actionable guidance on integrating them across all three paragraphs (including turning divergent Social Influence findings into a cohort-autonomy contrast)"
+    },
+    {
+      "text": "Nhắc kiểm tra đồng bộ sang Tóm tắt, Chương 5 (không đề xuất hàm ý quản trị như biến có tác động cho biến bị bác bỏ) và các chỉ số t-value, f², VIF, R² từ SmartPLS 4",
+      "passed": true,
+      "evidence": "Blind Comparator score 8.3/10. Strengths: Rigorous PLS-SEM statistical correction and strong Business Administration behavioral insights (low switching costs across competing digital banks/e-wallets and personal finance privacy alongside ECM, UTAUT2, variance reduction, and cross-sectional/mediation caveats); Practical pre-submission checks including '[1]–[5]' numbered-citation synchronization hazard, Cohen's f^2 thresholds (0.02, 0.15, 0.35), Inner VIF, 5,000 bootstrap subsamples, H1–H3 hypothesis mapping, and decimal dot/comma table synchronization; Strict citation honesty on unread Vietnamese papers with actionable guidance on integrating them across all three paragraphs (including turning divergent Social Influence findings into a cohort-autonomy contrast)"
+    }
+  ],
+  "summary": {
+    "passed": 4,
+    "failed": 1,
+    "total": 5,
+    "pass_rate": 0.8
+  },
+  "execution_metrics": {
+    "total_tool_calls": 6,
+    "total_steps": 5,
+    "errors_encountered": 0,
+    "output_chars": 10660,
+    "transcript_chars": 1200
+  },
+  "timing": {
+    "executor_duration_seconds": 510.0,
+    "grader_duration_seconds": 5.0,
+    "total_duration_seconds": 515.0
+  },
+  "claims": [
+    {
+      "claim": "Blind Comparator Overall Score: 8.3/10 (Winner: viet-luan-van-v2)",
+      "type": "quality",
+      "verified": false,
+      "evidence": "Both outputs are strong, statistically accurate on PLS-SEM (converting p = 0.000 to p < 0.001, rejecting Social Influence at beta = 0.064, p = 0.218 > 0.05, and interpreting standardized path coefficients in SD units under ceteris paribus), honest in refusing to fabricate empirical results for the three unread Vietnamese papers, and identical in accurately sorting the Vietnamese (by Given Name: An -> Bảo -> Tâm) and English (by Surname: Bhattacherjee -> Venkatesh) bibliographies while fixing Bhattacherjee (2001)'s page range from 351-378 to 351–370. Output A wins because its rewritten Chapter 4 prose completely eliminates AI stylistic and typographical tells—whereas Output B leaves a classic LLM parenthetical double em-dash ('— ... —') in Paragraph 1, non-standardly italicizes Vietnamese construct/stage phrases 18 times across three paragraphs, and reuses 'Ngoài ra,' after criticizing it—and because Output A adds deeper econometric and thesis-defense safeguards: unmodeled usage-tenure subgroup/moderation analysis, verifying whether the three Vietnamese citations from the AI-tainted draft actually exist in print, checking Likert scale polarity, and aligning Chapter 5 managerial implications strictly by |beta| without proposing solutions for the rejected Social Influence variable."
+    }
+  ],
+  "user_notes_summary": {
+    "uncertainties": [],
+    "needs_review": [],
+    "workarounds": []
+  }
+}
